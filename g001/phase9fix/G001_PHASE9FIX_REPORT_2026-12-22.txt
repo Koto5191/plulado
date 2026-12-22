@@ -1,0 +1,36 @@
+PLULADO G-001 PHASE9追加 HUD表示確認 報告書
+2026-12-22
+状態: 提出済み（技術確認済み）まで。GPTエル審査合格・こときくん最終承認・本編導入承認ではありません。
+前提: PHASE9準備工程合格を受け、GPTエル指摘「実行中のHUDが見える画像を提出してほしい」への追加提出。景観・造形・色の変更なし。ロゴ変更なし、アバターは仮カプセルのスケール確認のみ。既存main.tscn/main.gdはmd5同一で未変更（main.tscn 6cfb63166ba3f25d88b3ae6ca6eb90f0 / main.gd 4ceb8c2d04d82b59fd702b190e4721a2）。
+
+提出構成（リンクと報告書を一緒に出すためGitHub配置対象）
+- phase9fix/after/01_hud_running.png（1920x1080、実行中プレイモード画面）
+- phase9fix/after/02_hud_crop.png（HUD部分の拡大切り抜き）
+- phase9fix/comparison_before_after.png（左PHASE9基本視点・右PHASE9fix実行中画面）
+- 本報告書txt
+
+実施内容
+- テストエリアのプレイモード（引数なし起動時と同じ _start_play 経路）を実際に起動し、HUDの定期更新（0.5秒ごと）でFPS・draw calls・primitivesが入った状態の画面を撮影した。
+- 撮影用に --hud-shot 引数を追加。プレイモード開始後、物理フレームを進めてHUD更新を待ってからビューポート（3D画面＋CanvasLayerのHUD）を保存する。ゲーム本体の挙動・見た目は変えていない。
+- 撮影環境: Godot 4.3.stable、GL Compatibility、1920x1080、Linux/Xvfb、Mesa llvmpipe（ソフトウェア描画）。
+
+画像で確認できること
+- 01_hud_running.png 左上にHUDが表示され、数値が読める: 「PLULADO G-001 test area  FPS 1  draw 266  prim 753170」
+- 2行目・3行目の操作案内（移動・カメラ・Esc終了）も表示されている。
+- 仮カプセルと追従カメラ視点の景観（小道・川・草地）が一緒に写っている。
+- 02_hud_crop.png は同じHUD部分を拡大したもので、数値の判読用。
+
+数値の扱い（分けて記録）
+- FPS 1 は llvmpipe ソフトウェア描画の値で、実GPUの性能参考にはならない。
+- draw 266 / prim 753170 はこの追従カメラ視点での実測値。PHASE8基本視点（draw 293 / prim 817,568）とは視点が違うため単純比較しない。
+
+Windows実機確認（こときくん側・未完了として分ける）
+- Windows実機での起動、実GPUでのFPS、WASD・コントローラーの操作感、カメラ追従・回転の快適さ、HUDの実機表示は未検証。
+- 確認手順はPHASE9報告書のとおり。zip展開→PLULADO_G001_TestArea.exe起動（.pck同じ場所）→歩行とカメラ回転→HUD数値を基本視点/遠景/家付近で記録→Esc終了。
+- 本提出はHUD表示の証拠追加であり、Windows実機確認の代替ではない。
+
+直っていないところ・未検証
+- Windows実機・実GPU・実入力・カメラ追従の快適さ・正式アバター整合は未検証。
+- 境界壁は不可視。実プレイでの自然な理由付けは今後必要。
+- primitives約75〜82万（視点による）、LOD距離別切替は後工程。川の波紋は別工程。
+- 本編導入は未承認。
