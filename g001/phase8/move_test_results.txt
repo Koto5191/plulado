@@ -1,0 +1,5 @@
+path_walk frames=127 grounded=121 grounded_ratio=0.953 max_sink=-0.002 max_float=0.385 start=(-2.072963, 3.612673, 15.2) end=(-13.25544, 4.006648, -16.87195)
+house_collision final_xz_distance_to_centre=2.443 pos=(-13.49541, 3.986046, -17.55663) blocked=true
+tree_collision final_xz_distance_to_trunk=0.778 pos=(15.99947, 5.264824, -15.22214) blocked=true
+slope_walk frames=98 grounded_ratio=1.000 max_sink=0.009 end=(23.7782, 8.471778, -13.90699) end_ground=7.635
+stream_cross frames=15 grounded_ratio=1.000 max_sink=0.002 end=(10.67094, 3.039236, -1.881089)
