@@ -1,0 +1,23 @@
+# C1 grey 3D model v50 (2026-12-24)
+OBJ identical to v49. Main f.max()<11205, 22406 faces.
+Face/vertex numbers 0-based. Run python3 audit_shared.py here.
+Shared1 110414, shared2 33609.
+Known 9 segments are confirmed records; they do not mean
+exhaustive search beyond shared parts is complete.
+Exhaustiveness beyond known 9, coplanar overlap, and
+endpoint-only contact remain unconfirmed. No shape change.
+Non-shared candidate method: grid 0.1, AABB registration,
+1035920 candidates, segment-triangle both directions.
+Detected 9. Coplanar/endpoint separate unconfirmed.
+Run python3 check_intersections.py (numpy) here.
+Pairs sharing 1 or 2 vertices are excluded from intersection test.
+Main 22406 = torso/head/arms; other 15168 = hands/legs/feet/face.
+Zero-area 656 outside main, A0 B656 C0. Epsilon 1e-12.
+Epsilon 1e-12 only for determinant. Run python3 check_zero.py.
+Zero causes A duplicate index, B duplicate coords, C collinear.
+Run python3 check_zero_causes.py. Face/vertex 0-based.
+B: distinct indices, only 2 distinct coords. Strict area==0,
+no epsilon. Epsilon 1e-12 only intersection determinant.
+Scripts need numpy.
+Shared1 110414 and shared2 33609 geometry beyond shared
+part: unconfirmed. Coplanar/endpoint unconfirmed.
