@@ -1,0 +1,14 @@
+import csv
+from fractions import Fraction
+V=[];F=[]
+for l in open('c1-grey-3d-v116.obj'):
+ if l.startswith('v '):V.append(tuple(Fraction(x) for x in l.split()[1:4]))
+ if l.startswith('f '):F.append([int(x)-1 for x in l.split()[1:4]])
+def zero(i):
+ a,b,c=[V[j] for j in F[i]]
+ return len({a,b,c})<3
+rows=[r for r in csv.DictReader(open('nonmain-nonshared-hits.csv')) if r['zero']=='True']
+with open('detail1007.csv','w',newline='') as f:
+ w=csv.writer(f);w.writerow(['face1','face2','face1_zero','face2_zero'])
+ for r in rows:w.writerow([r['face1'],r['face2'],zero(int(r['face1'])),zero(int(r['face2']))])
+print(len(rows))
