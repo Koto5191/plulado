@@ -1,0 +1,167 @@
+# C1 grey 3D v158 — audit records
+
+## Scope and identity
+
+- `c1-grey-3d-v158.obj` is byte-identical to the v152 OBJ. No vertex, face, or shape change was made for v158; this version audits exact endpoint connectivity and continuity of the priority 409 segments within and across clusters.
+- Vertex and face numbers in the CSV files are 0-based.
+- The OBJ contains 19,125 vertices and 37,574 faces.
+- Main faces are the 22,406 faces whose maximum vertex index is below 11,205. The remaining 15,168 faces are treated as non-main faces in these checks.
+- `AUDIT_SUMMARY.md` is the single summary of confirmed results, definitions, limitations, and unresolved items.
+- `run.log` records the actual v158 execution described below. It is not carried over from v141 or v152.
+- `SHA256SUMS.txt` contains SHA-256 values for the other 78 submitted files. The checksum file itself is excluded by design, so the submitted folder contains 79 files in total.
+
+## Dependencies
+
+- Python 3.
+- NumPy for `detail409.py`, `check_cross.py`, `sweep_check.py`, `sat_check.py`, `independent_check.py`, and `aabb.py`.
+- The recorded v158 run used Python 3.12.3 and NumPy 1.26.4.
+- No network access is required.
+
+## Formal reproduction procedure
+
+Run the following commands once, in this order, from inside this folder. This is the only formal whole-folder reproduction procedure for v158.
+
+1. `python3 detail1007.py`
+   - Input: `pairs2343.csv`
+   - Output: `detail1007-regenerated.csv`
+2. `python3 detail927.py`
+   - Input: `pairs2343.csv`
+   - Output: `detail927-regenerated.csv`
+3. `python3 detail409.py`
+   - Inputs: `c1-grey-3d-v158.obj`, `hits409.csv`
+   - Output: `hits409-detail.csv`
+4. `python3 aggregate409.py`
+   - Input: `hits409-detail.csv` produced by step 3
+   - Output: `hits409-aggregate-regenerated.csv`
+5. `python3 check_cross.py`
+   - Input: `c1-grey-3d-v158.obj`
+   - Output: `cross-hits.csv`
+6. `python3 sweep_check.py`
+   - Inputs: `c1-grey-3d-v158.obj`, `cross-hits.csv` produced by step 5
+   - Outputs: `sweep-candidates.csv`, `sweep-hits.csv`
+7. `python3 sat_check.py`
+   - Inputs: `c1-grey-3d-v158.obj`, `sweep-candidates.csv` produced by step 6
+   - Output: `sat-hits.csv`
+8. `python3 independent_check.py`
+   - Inputs: `c1-grey-3d-v158.obj`, `hits409.csv`, `cross-hits.csv`
+   - Output: `independent.csv`
+9. `python3 aabb.py`
+   - Input: `c1-grey-3d-v158.obj`
+   - Output: `aabb_candidates.csv`
+10. `python3 shared_pairs.py`
+    - Input: `c1-grey-3d-v158.obj`
+    - Outputs: `shared_pairs.csv`, `shared_pairs.log`
+11. `python3 shared_coordinate_audit.py`
+    - Input: `c1-grey-3d-v158.obj`
+    - Outputs: `coordinate-shared-pairs.csv`, `coordinate-only-pairs.csv`, `shared-coordinate-summary.csv`
+12. `python3 shared_coordinate_audit_check.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `coordinate-shared-pairs.csv`, `coordinate-only-pairs.csv`
+    - Output: independent mismatch counts on stdout; exit code 0 only on exact match
+13. `python3 coordinate_only_classification.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `coordinate-only-pairs.csv`
+    - Outputs: `coordinate-only-classification.csv`, `coordinate-only-classification-summary.csv`
+14. `python3 coordinate_only_classification_check.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `coordinate-only-pairs.csv`, `coordinate-only-classification.csv`
+    - Output: independent exact-clipping mismatch counts on stdout; exit code 0 only on exact match
+15. `python3 all_mesh_candidates.py`
+    - Input: `c1-grey-3d-v158.obj`
+    - Outputs: `all-mesh-aabb-candidates.csv`, `all-mesh-candidate-summary.csv`
+16. `python3 all_mesh_candidates_check.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `all-mesh-aabb-candidates.csv`, `aabb_candidates.csv`
+    - Output: independent y-sweep mismatch counts on stdout; exit code 0 only on exact match
+17. `python3 remaining_candidates_classification.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `all-mesh-aabb-candidates.csv`
+    - Outputs: `remaining-candidates-classification.csv`, `remaining-candidates-classification-summary.csv`
+    - Transport note: the submitted classification CSV is split into `remaining-candidates-classification.csv.part-00` and `remaining-candidates-classification.csv.part-01` because the single CSV exceeds the GitHub web upload limit. Concatenating the two parts in order reconstructs `remaining-candidates-classification.csv` byte for byte.
+18. `python3 remaining_candidates_classification_check.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `all-mesh-aabb-candidates.csv`, `remaining-candidates-classification.csv`
+    - Output: independent exact-clipping mismatch counts on stdout; exit code 0 only on exact match
+19. `python3 segment_overlap_cause.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `remaining-candidates-classification.csv` or its two submitted parts
+    - Outputs: `segment-overlap-cause.csv`, `segment-overlap-cause-summary.csv`
+20. `python3 segment_overlap_cause_check.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `remaining-candidates-classification.csv` or its two submitted parts, `segment-overlap-cause.csv`
+    - Output: independent mismatch counts on stdout; exit code 0 only on exact match
+21. `python3 cluster_geometry.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `segment-overlap-cause.csv`
+    - Outputs: `cluster-geometry.csv`, `cluster-geometry-summary.csv`
+22. `python3 cluster_geometry_check.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `segment-overlap-cause.csv`, `cluster-geometry.csv`
+    - Output: independent exact-clipping recomputation of intersection endpoints, bounding boxes, and arithmetic-mean centers; mismatch counts on stdout; exit code 0 only on exact match
+23. `python3 segment_length_direction.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `segment-overlap-cause.csv`
+    - Outputs: `segment-length-direction.csv`, `segment-length-direction-summary.csv`
+24. `python3 segment_length_direction_check.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `segment-overlap-cause.csv`, `segment-length-direction.csv`, `segment-length-direction-summary.csv`
+    - Outputs: `segment-length-direction-summary-independent.csv`; independent exact-clipping per-segment and 41-cluster summary mismatch counts on stdout; exit code 0 only on exact match
+    - Definitions: direction is delta/length with sign canonicalized so the first component with absolute value above 1e-12 is positive; cluster direction is the normalized mean of canonical directions; coherence is mean absolute dot product to that direction; parallel means the exact Fraction cross product of the two deltas is (0, 0, 0). Summary statistics use unrounded lengths.
+
+25. `python3 priority409_endpoint.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `segment-overlap-cause.csv`
+    - Outputs: `priority409-endpoint.csv`, `priority409-endpoint-summary.csv`
+    - Definitions: endpoints are sorted lexicographically by exact coordinates; exact barycentric coordinates classify each endpoint on each triangle as face_interior (no zero), edge (one zero), or vertex (two zeros). No tolerance is used.
+26. `python3 priority409_endpoint_check.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `segment-overlap-cause.csv`, `priority409-endpoint.csv`, `priority409-endpoint-summary.csv`
+    - Output: opposite-direction exact clipping with exact vertex/edge tests; missing/extra/mismatch/duplicate counts on stdout; exit code 0 only on exact match
+
+27. `python3 priority409_endpoint_exact.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `segment-overlap-cause.csv`
+    - Outputs: `priority409-endpoint-exact.csv`, `priority409-endpoint-exact-summary.csv`
+    - Definitions: exact values are stored as numerator/denominator; edge vertices are global 0-based OBJ vertex indices in cyclic face order; edge_t is the exact parameter from the first edge vertex to the second; vertex is the global 0-based index when applicable.
+28. `python3 priority409_endpoint_exact_check.py`
+    - Inputs: `c1-grey-3d-v158.obj`, `segment-overlap-cause.csv`, `priority409-endpoint-exact.csv`, `priority409-endpoint-exact-summary.csv`
+    - Output: opposite-direction exact clipping, signed-area barycentric coordinates, and exact edge identification; missing/extra/mismatch/duplicate counts on stdout; exit code 0 only on exact match
+
+29. `python3 priority409_connectivity.py`
+    - Inputs: `priority409-endpoint-exact.csv`
+    - Output: `priority409-connectivity.csv`
+    - Definitions: segments are edges between exact rational endpoints; endpoints connect only when all three exact coordinates are equal. Rows cover each priority-409 cluster, all 409 segments, and each component pair.
+30. `python3 priority409_connectivity_check.py`
+    - Inputs: `priority409-endpoint-exact.csv`, `priority409-connectivity.csv`
+    - Output: independent breadth-first-search connectivity recomputation; missing/extra/mismatch/duplicate counts on stdout; exit code 0 only on exact match
+
+`shared_pairs.log` is a generated side output and is not one of the 79 submitted files. The other outputs named above are included in the submission.
+
+After reproduction, verify file integrity from inside this folder with:
+
+```sh
+sha256sum -c SHA256SUMS.txt
+```
+
+That command checks the 78 files listed in `SHA256SUMS.txt`. It does not check `SHA256SUMS.txt` itself.
+
+## Individual checks
+
+Running one script by itself is an individual check, not the formal whole-folder reproduction procedure. In particular:
+
+- `aggregate409.py` depends on the current `hits409-detail.csv`.
+- `sweep_check.py` compares against the current `cross-hits.csv`.
+- `sat_check.py` depends on the current `sweep-candidates.csv`.
+- `independent_check.py` depends on the current `hits409.csv` and `cross-hits.csv`.
+
+For a whole-folder result, use the thirty-step order above rather than combining separate partial runs.
+
+## Definitions used in the summary
+
+- 439,802 is the number of main/non-main candidate pairs produced by the spatial-grid candidate extraction in `check_cross.py`.
+- 9,433 is the number of main/non-main candidate pairs whose axis-aligned bounding boxes overlap, as produced by the sweep/AABB candidate extraction. These are different candidate sets from different extraction methods; neither number is itself an intersection count.
+- The 409 priority pairs produce 815 detailed detection records in `hits409-detail.csv`: 808 normal records and 7 boundary-classified records.
+- Aggregating those 815 records by unique face pair gives 409 pairs: 404 pairs containing normal records and 5 boundary-only pairs.
+- Boundary classification uses `min_bary < 1e-8`; it is a numerical classification, not proof of exact geometric boundary contact.
+- Coordinate-shared means at least one exact vertex coordinate is common, regardless of vertex index. Coordinate-only means coordinate-shared with no common vertex index. Coordinates are compared as integers scaled by 1,000,000, with no tolerance.
+- Duplicate-coordinate degeneracy means fewer than three distinct exact coordinates. Geometric zero area means the exact integer cross product is zero, including three distinct collinear coordinates. These are counted separately.
+- Coplanar-or-collinear is exact plane/line membership, not parallelism alone. Triangle/triangle requires parallel normals and a vertex in the other plane; segment/triangle requires direction parallel to the plane and an endpoint in the plane; segment/segment requires parallel directions and a point on the other segment's line.
+- Intersection-dimension classification of all 335,765 AABB candidates is complete. The cause and design intent of classified contacts are separate unresolved items.
+
+## Limitations and unresolved items
+
+The following remain unresolved and must not be treated as passed:
+
+- Cause and design intent of segment-overlap intersections beyond ordinary shared-edge adjacency, including the 409-pair set, and whether the 656 degenerate faces are intended.
+- Cause and design intent of coplanar, endpoint, edge, and vertex contacts whose existence and intersection dimension have been classified.
+- Design intent of duplicate coordinates and the 656 zero-area faces.
+- Cause and design intent of the 409 priority pairs.
+- A fully independent triangle-intersection verification. Cross and Sweep use different candidate extraction but related segment/triangle logic, and SAT receives Sweep's 9,433 candidates.
+- Formal adoption of the model.
+
+Reproducing the thirty commands verifies these records and outputs; it does not by itself prove that the unresolved geometry is safe or complete.
