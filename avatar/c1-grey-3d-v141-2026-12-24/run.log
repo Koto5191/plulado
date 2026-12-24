@@ -1,0 +1,91 @@
+2026-12-24T05:45:08+00:00
+/home/hatch/workspace/plulado-avatar/c1-grey-3d-v141-2026-12-24
+Python 3.12.3
+numpy 1.26.4
+time 2026-12-24T05:45:08+00:00 command python3 detail1007.py
+exit_code 0
+stdout
+detail1007 regenerated 1007
+stderr
+time 2026-12-24T05:45:08+00:00 command python3 detail927.py
+exit_code 0
+stdout
+detail927 regenerated 927
+stderr
+time 2026-12-24T05:45:08+00:00 command python3 detail409.py
+exit_code 0
+stdout
+detail409 815 boundary 7
+stderr
+time 2026-12-24T05:45:08+00:00 command python3 aggregate409.py
+exit_code 0
+stdout
+aggregate regenerated 409
+stderr
+time 2026-12-24T05:45:08+00:00 command python3 check_cross.py
+exit_code 0
+stdout
+cross candidates 439802 hits 1031 [(52, 28619), (65, 28619), (75, 28617), (75, 28618), (75, 28619), (77, 28616), (77, 28617), (81, 28615), (86, 28617), (89, 28615), (89, 28616), (1686, 28686), (1687, 28686), (1687, 28687), (1687, 28688), (1701, 28690), (1701, 28691), (1701, 28692), (1702, 28688), (1702, 28689)]
+stderr
+time 2026-12-24T05:46:40+00:00 command python3 sweep_check.py
+exit_code 0
+stdout
+sweep candidates 9433 hits 1031
+match 1031 missing 0 extra 0
+MATCH
+stderr
+time 2026-12-24T05:47:37+00:00 command python3 sat_check.py
+exit_code 0
+stdout
+sat candidates 9433 hits 1031
+stderr
+time 2026-12-24T05:47:41+00:00 command python3 independent_check.py
+exit_code 0
+stdout
+independent rows 1440
+stderr
+time 2026-12-24T05:47:41+00:00 command python3 aabb.py
+exit_code 0
+stdout
+Counter({('main-main', True): 144023, ('nonmain-nonmain', True): 88320, ('nonmain-nonmain', False): 63969, ('main-main', False): 30020, ('main-nonmain', False): 9433})
+stderr
+time 2026-12-24T05:48:01+00:00 command python3 shared_pairs.py
+exit_code 0
+stdout
+37574 232343 Counter({1: 176318, 2: 56025})
+stderr
+SHA-256 submitted 35 files only
+e5df6423873cb27c4c316f95a0c39dcd52775f615bfc835fe39eb345a22ccfd7  README.md
+627737ba181749afcf3cae3110f88d22351d8db0cf1dbbe24f066c8b27142433  AUDIT_SUMMARY.md
+f2580f15c3441daeadd095e947f8bcdad2acf3cc05cd010e164e04e8d0b1144f  c1-grey-3d-v141.obj
+441d54f1f251b2da4c220c53a2f6e5be16dd26a004c9f02395a67bfedf02c4ef  aabb.py
+7e1598a6db439bb62fa632a0e1fc626b423bced4b3f46fd615d4f1cc643453f6  aabb_candidates.csv
+13defe7f1c33958d261830bbc7bde26547d1580a62565893587ba574b44ceaea  aabb.log
+e6195bafbb2fb3434c5fc0fa3ba12da01b4ac7b5939dd4a31fa6052e5f8c0160  plan.log
+922de1bb042d989a2d285d1d7058efc6a7f62d5a240be734fb1b0bcf462ac38c  sat.log
+8ed464962034090fa0d10a41b3beef6edc61817d22a772bb50a78bcfa2db8fd7  compare.csv
+4f2a50a00856b89f5ff859b806e88f2e1b6931158b84e398a223b3de528a44e4  hits409-aggregate.csv
+2eba429ec321bb7e2a9ce33b064462ea803fa302c77d85e8710c12a50f664c6c  relation.csv
+2e987d7b1dc755c16bd93ebbee81bf878c08828b2cde35a0334655fc8dd81e71  pairs2343.csv
+5b1f2b9f0d9038b2dc58a295e1934beb5fe1d279559389037a282490cbadea72  detail1007.py
+75cbee234d05b80ab640a9794e536d10b9d1c9526158037d16872294497f8f56  detail927.py
+824375b9d9923d33ea4cb0379c0bcae484c5a7f06c49c56731a6b6dea2ff4ab5  aggregate409.py
+91c757e7f08291363a96b1e71213eb62bdb0dd88a3566733c92cad946df9b01c  detail1007-regenerated.csv
+e84c401e17f8c36bc4c7389044f5143b30d67f37d462e337459d49b35f696823  detail927-regenerated.csv
+4f2a50a00856b89f5ff859b806e88f2e1b6931158b84e398a223b3de528a44e4  hits409-aggregate-regenerated.csv
+ce21f699ba62e95a51bb7b84c790a2e41602f9e9c689cfc00f293564513424a8  check_cross.py
+2246f68689cee7dc994d99053ddc17b7da2c2396d840f954434b959056d7bb1b  sweep_check.py
+25f2029521db68008fe4d1c7116057e6daf638963d3b00fc9ceb6d13987bcfd6  detail409.py
+be582702eaefbc01eae496f5bf8626b999cf61bfda554a937bbac67ee777bda1  independent_check.py
+6f51e7acadf893c1af5c4cfa81611a80cca38c6b11aa36c9bac4732b9a932970  sat_check.py
+40d61603bda1997f39989a310378de2a89761458d4ac5845c8c073015f41fe8f  sweep-candidates.csv
+c36211d6d2b2f2e603fc72e9afaef1d9760aa718365342427eae1bf62b8a4303  sweep-hits.csv
+f0544839f44d2db0e3f53ba2989a16c339271f12cbd9baea47930f7024e3ccf1  independent.csv
+6c58c6e99426df53187df2d13efb4662b4aa594169b38416ba01c8cbf3ed01c8  hits409-detail.csv
+c36211d6d2b2f2e603fc72e9afaef1d9760aa718365342427eae1bf62b8a4303  sat-hits.csv
+8c0a90655423e99ba6c67b3b59aba753f16dc9ec6afea64c5be009595c2d6c77  shared_pairs.py
+8cdd247b21e7e2bd9bcec64803b6c45393753203a33e6160e68ddb4a8b79c7f2  shared_pairs.csv
+80fd2fd6949970a065b29c7de86777796e36eccc3f381a888aebbb9ddf5a43ec  detail1007.csv
+71694e036b40d977f9de893c4771d407e1477db264fade33fe9f6783fd52670b  detail927.csv
+cdb5ea372534f7dd0e567f14f3589ab1ed8b5a221b4cff091eefaf31a089e6a1  hits409.csv
+c36211d6d2b2f2e603fc72e9afaef1d9760aa718365342427eae1bf62b8a4303  cross-hits.csv
