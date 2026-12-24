@@ -1,0 +1,101 @@
+2026-12-24T05:25:06+00:00
+/home/hatch/workspace/plulado-avatar/c1-grey-3d-v137-2026-12-24
+Python 3.12.3
+numpy 1.26.4
+command python3 detail1007.py
+detail1007 regenerated 1007
+exit_code 0
+command python3 detail927.py
+detail927 regenerated 927
+exit_code 0
+command python3 detail409.py
+detail409 815 boundary 7
+exit_code 0
+command python3 aggregate409.py
+aggregate regenerated 409
+exit_code 0
+command python3 check_cross.py
+cross candidates 439802 hits 1031 [(52, 28619), (65, 28619), (75, 28617), (75, 28618), (75, 28619), (77, 28616), (77, 28617), (81, 28615), (86, 28617), (89, 28615), (89, 28616), (1686, 28686), (1687, 28686), (1687, 28687), (1687, 28688), (1701, 28690), (1701, 28691), (1701, 28692), (1702, 28688), (1702, 28689)]
+exit_code 0
+command python3 sweep_check.py
+sweep candidates 9433 hits 1031
+match 1031 missing 0 extra 0
+MATCH
+exit_code 0
+command python3 sat_check.py
+sat candidates 9433 hits 1031
+exit_code 0
+command python3 independent_check.py
+independent rows 1440
+exit_code 0
+command python3 aabb.py
+Counter({('main-main', True): 144023, ('nonmain-nonmain', True): 88320, ('nonmain-nonmain', False): 63969, ('main-main', False): 30020, ('main-nonmain', False): 9433})
+exit_code 0
+command python3 shared_pairs.py
+37574 232343 Counter({1: 176318, 2: 56025})
+exit_code 0
+bfea313a581e948d68f5f079c8cd5ef8bb9073de867a13b145c14b58fb869846  README.md
+530a155601bac74bb5a51359668fcae740fe2aa2104e5bb3393ae496340c598a  AUDIT_SUMMARY.md
+bbd3f1f89dc441f60674d5cc5856dd40879bcff3f62cfe2ac9c4005e35a4d0c2  aabb.py
+824375b9d9923d33ea4cb0379c0bcae484c5a7f06c49c56731a6b6dea2ff4ab5  aggregate409.py
+75b4fa7abc3941e73d216c1e1cb6ad459c0d2c70f9c32ed7e1ad52a0a669a53d  audit_shared.py
+33678241cde5a796a64179704c7762ac7c16e7b84a46aca44c4b08fffda0931e  boundary7_exact.py
+61f090602c00eb6983019ecab018200bf2b99fb5dd85d8b543e96ac8c3951bbb  check_all_shared.py
+5ea317a16afc0be24aa57e732ebbf6079062b68edb1f0105b37588927e174b90  check_collinear.py
+1ad97a9b1f194ecc1f81f284f594999c3ba04d343241c63740ad6a7fb01441aa  check_collinear3d.py
+fb69143fc13164a97a9ce1911aea4deb78e213e3f29c0fab70c6e1b6d1e93463  check_cross.py
+30554ab878524af01f7c0ce03f48ff4c8e28b2aefe500ce9b0b84b104cd1a6d2  check_dup_coords.py
+421846b3e153480343283a90fd8c1b9d65fda17c50429faf4a987cbacac0bb5f  check_intersections.py
+3eae7f013c044e4877deb9e898a1c47bb6399dcf431d9d4e5997853ff1df7c89  check_nonmain_nonshared.py
+4a59d8a4ac276d080084d1374dacde70db57dbfc86a10177f78b71a757ed2031  check_nonmain_shared1.py
+24ea3e6123947586cc86ba0f90e1b8f8e0822eb2d0f78262d6b7118e8ae01249  check_nonmain_shared1_coplanar.py
+89bbeb3598a900353e485b1ba93fc5e3ab924922eb179a1c8b405481b648461f  check_nonmain_shared2.py
+312593f39ca38d1184d5b926dc651cb2969fc7a923714f0ca4612537d87a1243  check_shared1.py
+fdf356298d5375c0abaa83dffa773d1b2f37990c724fd8920c058f221c9df72d  check_shared1_boundary.py
+40e5247e6c0382074d8171b9a2e6aaa7aa8918e8e0061a43feecaa694738adb8  check_shared1_coplanar.py
+739b1f293d307025f3cea2a3b0adb89b453ca11688e71863f7d2a181ec207df1  check_shared1_detail.py
+57ccf6909115a3199a19da2ba72fafd5e28017fa992cc838afe5cd95318b1c42  check_shared2.py
+d91c495ed1de69a0b947b7e4f455155c0d42c04608299abd401f34434842291b  check_zero.py
+9cafde8e4a8009400fdae622799320ae4a20eb05eb88f6e80268de30cde45a59  check_zero_causes.py
+eed3c0ce35557e9304f890903d721a1dd51b038496ad50aae56a383354b846c1  check_zero_locations.py
+eef8031b9781b027761259e0f3f1eadbe6fed9f12e8617c1c8e9156b3e5a6eb3  classify44.py
+5b1f2b9f0d9038b2dc58a295e1934beb5fe1d279559389037a282490cbadea72  detail1007.py
+f59c3a7a46bab9a29c2d4e5f372c7bb92b996c7666d10c78c098587ca4468f89  detail409.py
+f2a1c0c7356c5604791e3967a97da077e8841f75b38fa7f6f2589e3dba49cfdd  detail44.py
+75cbee234d05b80ab640a9794e536d10b9d1c9526158037d16872294497f8f56  detail927.py
+51286629e00d5dc55a1abb6ca0d7ad37d1b53de996b259dc1f2d37f76f3c91f1  independent_check.py
+2b633b4229f5f2b18bf19d7d6b36544d0544615c3c63053ccd08917517cc9f31  make_dup_map.py
+203e0d5956a611b3fc6e66ca3fd5782eaa0c35676ced2bdab0faa8e1de6fc4aa  sat_check.py
+c54d3243d06eb57d892997dfb1cc6da87f592ca46cbaf9d3f9f35f0d92e1305b  shared_pairs.py
+54fa1c2e98b42caded5a096abf92c640cfbea00b8183c56bb21a8815cd73dfbb  sweep_check.py
+7e1598a6db439bb62fa632a0e1fc626b423bced4b3f46fd615d4f1cc643453f6  aabb_candidates.csv
+fd0681171d4ea3ddc86ea0e9001167c061ee6aeaa54bcab5a3cf149a29b9f470  boundary7.csv
+b0db0b74aa7f4859e9fdf44d318b09332546d788099d77de5fe46e902d024c80  boundary7_exact.csv
+678c5a7bfd8f64e7be4b639296ae89a8bea19a8626aed10dc84973994846de3d  c1-grey-3d-v137-audit.csv
+fd2d96201c2e28e117d5ac4b5ff5051b9d029133c75c43d729f1a117e96dd134  c1-grey-3d-v137-segments.csv
+8ed464962034090fa0d10a41b3beef6edc61817d22a772bb50a78bcfa2db8fd7  compare.csv
+c36211d6d2b2f2e603fc72e9afaef1d9760aa718365342427eae1bf62b8a4303  cross-hits.csv
+91c757e7f08291363a96b1e71213eb62bdb0dd88a3566733c92cad946df9b01c  detail1007-regenerated.csv
+80fd2fd6949970a065b29c7de86777796e36eccc3f381a888aebbb9ddf5a43ec  detail1007.csv
+e84c401e17f8c36bc4c7389044f5143b30d67f37d462e337459d49b35f696823  detail927-regenerated.csv
+71694e036b40d977f9de893c4771d407e1477db264fade33fe9f6783fd52670b  detail927.csv
+48a44d6d6342b96af0e280c9751e71aa8da4ae5d710c075fff5ee2a90308def4  dup-map.csv
+4f2a50a00856b89f5ff859b806e88f2e1b6931158b84e398a223b3de528a44e4  hits409-aggregate-regenerated.csv
+4f2a50a00856b89f5ff859b806e88f2e1b6931158b84e398a223b3de528a44e4  hits409-aggregate.csv
+6c58c6e99426df53187df2d13efb4662b4aa594169b38416ba01c8cbf3ed01c8  hits409-detail.csv
+cdb5ea372534f7dd0e567f14f3589ab1ed8b5a221b4cff091eefaf31a089e6a1  hits409.csv
+4bac7b19ab0a52952f9043f11c5ae9c24d8a7916159700c9fd10923b2347f015  hits44-classified.csv
+9eae1bc2b0c902379468d2a984e3313b81dbf632361d25410b47530bd5cb6397  hits44-detail.csv
+f0544839f44d2db0e3f53ba2989a16c339271f12cbd9baea47930f7024e3ccf1  independent.csv
+807d921d09fd0a28ef6f94ed4383ab86b550b52842231c799b39ec8076ecd072  nonmain-nonshared-hits.csv
+7e0dfbd6f9e9f663cf5a1331435d5af083d7a2acd21a3bac5bde18675e483715  nonmain-shared1-hits.csv
+2e987d7b1dc755c16bd93ebbee81bf878c08828b2cde35a0334655fc8dd81e71  pairs2343.csv
+2eba429ec321bb7e2a9ce33b064462ea803fa302c77d85e8710c12a50f664c6c  relation.csv
+c36211d6d2b2f2e603fc72e9afaef1d9760aa718365342427eae1bf62b8a4303  sat-hits.csv
+477f14221437a9d8b5a7c98c41e3f3c5848e72ca3a50b89f5c1cfb0fbda36098  shared1-boundary-contacts.csv
+66d9a5eb6875dc74c9b3eb5dab0debbb33368892966ca8d987ebbb7f98e2a026  shared1-hits.csv
+8cdd247b21e7e2bd9bcec64803b6c45393753203a33e6160e68ddb4a8b79c7f2  shared_pairs.csv
+40d61603bda1997f39989a310378de2a89761458d4ac5845c8c073015f41fe8f  sweep-candidates.csv
+c36211d6d2b2f2e603fc72e9afaef1d9760aa718365342427eae1bf62b8a4303  sweep-hits.csv
+713578c491a4e6fbd17f61e2b3f216da8bb66c1f37fa11f2d0a7109d303dc5e2  zero-area-causes.csv
+f2580f15c3441daeadd095e947f8bcdad2acf3cc05cd010e164e04e8d0b1144f  c1-grey-3d-v137.obj
