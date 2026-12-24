@@ -1,0 +1,310 @@
+C1 grey 3D v149 actual execution record
+record_started_at 2026-12-24T07:07:21.168873+00:00
+working_directory /home/hatch/workspace/plulado-avatar/c1-grey-3d-v149-2026-12-24
+python 3.12.3
+python_executable /usr/bin/python3
+numpy 1.26.4
+procedure README.md formal eighteen-step reproduction procedure
+note Corrected coplanar-or-collinear definition is used in steps 13 and 17; independent checks are steps 14 and 18.
+
+started_at 2026-12-24T07:07:21.169216+00:00
+command python3 detail1007.py
+finished_at 2026-12-24T07:07:21.203021+00:00
+exit_code 0
+stdout_begin
+detail1007 regenerated 1007
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:07:21.203046+00:00
+command python3 detail927.py
+finished_at 2026-12-24T07:07:21.230954+00:00
+exit_code 0
+stdout_begin
+detail927 regenerated 927
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:07:21.230980+00:00
+command python3 detail409.py
+finished_at 2026-12-24T07:07:21.527269+00:00
+exit_code 0
+stdout_begin
+detail409 815 boundary 7
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:07:21.527302+00:00
+command python3 aggregate409.py
+finished_at 2026-12-24T07:07:21.553864+00:00
+exit_code 0
+stdout_begin
+aggregate regenerated 409
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:07:21.553893+00:00
+command python3 check_cross.py
+finished_at 2026-12-24T07:08:51.897240+00:00
+exit_code 0
+stdout_begin
+cross candidates 439802 hits 1031 [(52, 28619), (65, 28619), (75, 28617), (75, 28618), (75, 28619), (77, 28616), (77, 28617), (81, 28615), (86, 28617), (89, 28615), (89, 28616), (1686, 28686), (1687, 28686), (1687, 28687), (1687, 28688), (1701, 28690), (1701, 28691), (1701, 28692), (1702, 28688), (1702, 28689)]
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:08:51.897268+00:00
+command python3 sweep_check.py
+finished_at 2026-12-24T07:09:49.544759+00:00
+exit_code 0
+stdout_begin
+sweep candidates 9433 hits 1031
+match 1031 missing 0 extra 0
+MATCH
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:09:49.544798+00:00
+command python3 sat_check.py
+finished_at 2026-12-24T07:09:52.591565+00:00
+exit_code 0
+stdout_begin
+sat candidates 9433 hits 1031
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:09:52.591593+00:00
+command python3 independent_check.py
+finished_at 2026-12-24T07:09:52.946408+00:00
+exit_code 0
+stdout_begin
+independent rows 1440
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:09:52.946453+00:00
+command python3 aabb.py
+finished_at 2026-12-24T07:10:13.585004+00:00
+exit_code 0
+stdout_begin
+Counter({('main-main', True): 144023, ('nonmain-nonmain', True): 88320, ('nonmain-nonmain', False): 63969, ('main-main', False): 30020, ('main-nonmain', False): 9433})
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:10:13.585034+00:00
+command python3 shared_pairs.py
+finished_at 2026-12-24T07:10:14.006529+00:00
+exit_code 0
+stdout_begin
+37574 232343 Counter({1: 176318, 2: 56025})
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:10:14.006561+00:00
+command python3 shared_coordinate_audit.py
+finished_at 2026-12-24T07:10:15.800700+00:00
+exit_code 0
+stdout_begin
+vertices 19125
+faces 37574
+unique_exact_coordinates 18489
+coordinate_shared_pairs 279879
+coordinate_shared_common_1 223198
+coordinate_shared_common_2 56681
+coordinate_shared_common_3 0
+index_shared_pairs 232343
+index_shared_common_1 176318
+index_shared_common_2 56025
+index_shared_common_3 0
+coordinate_only_pairs 47536
+coordinate_only_common_1 47536
+coordinate_only_common_2 0
+coordinate_only_common_3 0
+index_shared_not_coordinate_shared 0
+duplicate_coordinate_degenerate_faces 656
+geometric_zero_area_faces 656
+geometric_zero_area_without_duplicate_coordinate 0
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:10:15.800727+00:00
+command python3 shared_coordinate_audit_check.py
+finished_at 2026-12-24T07:10:17.924919+00:00
+exit_code 0
+stdout_begin
+independent_coordinate_shared_pairs 279879
+independent_index_shared_pairs 232343
+independent_coordinate_only_pairs 47536
+duplicate_coordinate_degenerate_faces 656
+geometric_zero_area_faces 656
+missing 0 extra 0 value_mismatches 0
+coordinate_only_missing 0 coordinate_only_extra 0 coordinate_only_value_mismatches 0
+duplicate_rows 0 duplicate_coordinate_only_rows 0
+MATCH
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:10:17.924956+00:00
+command python3 coordinate_only_classification.py
+finished_at 2026-12-24T07:10:27.891814+00:00
+exit_code 0
+stdout_begin
+coordinate_only_pairs 47536
+point_only 47536
+segment_overlap 0
+area_overlap 0
+unresolved 0
+segment_segment 11720
+segment_triangle 12048
+triangle_segment 12048
+triangle_triangle 11720
+main_main 0
+main_nonmain 0
+nonmain_main 0
+nonmain_nonmain 47536
+coplanar_or_collinear 0
+not_coplanar_or_collinear 47536
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:10:27.891842+00:00
+command python3 coordinate_only_classification_check.py
+finished_at 2026-12-24T07:10:32.068604+00:00
+exit_code 0
+stdout_begin
+independent_pairs 47536
+independent_point_only 47536
+independent_segment_overlap 0
+independent_area_overlap 0
+independent_unresolved 0
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:10:32.068633+00:00
+command python3 all_mesh_candidates.py
+finished_at 2026-12-24T07:10:39.480607+00:00
+exit_code 0
+stdout_begin
+faces 37574
+aabb_candidates 335765
+main_main 174043
+main_nonmain 9433
+nonmain_nonmain 152289
+index_shared_not_fully_classified 232343
+coordinate_only_classified_point_only 47536
+no_common_coordinate_unclassified 55886
+main_main_no_common_coordinate 30020
+main_nonmain_no_common_coordinate 9433
+nonmain_nonmain_no_common_coordinate 16433
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:10:39.480635+00:00
+command python3 all_mesh_candidates_check.py
+finished_at 2026-12-24T07:10:47.340761+00:00
+exit_code 0
+stdout_begin
+independent_aabb_candidates 335765
+independent_no_common_coordinate_unclassified 55886
+missing 0 extra 0 mismatches 0
+existing_missing 0 existing_extra 0 existing_mismatches 0
+duplicate_rows 0 existing_duplicate_rows 0
+MATCH
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:10:47.340796+00:00
+command python3 remaining_candidates_classification.py
+finished_at 2026-12-24T07:12:58.357232+00:00
+exit_code 0
+stdout_begin
+remaining_candidate_pairs 288229
+no_intersection 54425
+point_only 175664
+segment_overlap 58140
+area_overlap 0
+unresolved 0
+segment_segment 656
+segment_triangle 1768
+triangle_segment 1832
+triangle_triangle 283973
+main_main 174043
+main_nonmain 9433
+nonmain_main 0
+nonmain_nonmain 104753
+coplanar_or_collinear 5803
+not_coplanar_or_collinear 282426
+degenerate_involved 4256
+degenerate_not_involved 283973
+prior_status_classification:index_shared_not_fully_classified:point_only 175652
+prior_status_classification:index_shared_not_fully_classified:segment_overlap 56691
+prior_status_classification:no_common_coordinate_unclassified:no_intersection 54425
+prior_status_classification:no_common_coordinate_unclassified:point_only 12
+prior_status_classification:no_common_coordinate_unclassified:segment_overlap 1449
+region_classification:main-main:no_intersection 30011
+region_classification:main-main:point_only 110406
+region_classification:main-main:segment_overlap 33626
+region_classification:main-nonmain:no_intersection 8402
+region_classification:main-nonmain:segment_overlap 1031
+region_classification:nonmain-nonmain:no_intersection 16012
+region_classification:nonmain-nonmain:point_only 65258
+region_classification:nonmain-nonmain:segment_overlap 23483
+stdout_end
+stderr_begin
+
+stderr_end
+
+started_at 2026-12-24T07:12:58.357274+00:00
+command python3 remaining_candidates_classification_check.py
+finished_at 2026-12-24T07:13:31.246430+00:00
+exit_code 0
+stdout_begin
+independent_pairs 288229
+independent_no_intersection 54425
+independent_point_only 175664
+independent_segment_overlap 58140
+independent_area_overlap 0
+independent_unresolved 0
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+stdout_end
+stderr_begin
+
+stderr_end
+
+checksum_note SHA256SUMS.txt is generated after this execution record and lists the other 54 submitted files; SHA256SUMS.txt itself is excluded by design. The remaining-candidates classification CSV is submitted as two ordered part files.
