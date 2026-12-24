@@ -1,0 +1,352 @@
+C1 grey 3D v160 formal reproduction run
+date: 2026-12-24 18:57:13 JST
+python: Python 3.12.3
+numpy: 1.26.4
+folder: c1-grey-3d-v160-2026-12-24
+
+[1/34] python3 detail1007.py
+detail1007 regenerated 1007
+exit_code: 0
+
+[2/34] python3 detail927.py
+detail927 regenerated 927
+exit_code: 0
+
+[3/34] python3 detail409.py
+detail409 815 boundary 7
+exit_code: 0
+
+[4/34] python3 aggregate409.py
+aggregate regenerated 409
+exit_code: 0
+
+[5/34] python3 check_cross.py
+cross candidates 439802 hits 1031 [(52, 28619), (65, 28619), (75, 28617), (75, 28618), (75, 28619), (77, 28616), (77, 28617), (81, 28615), (86, 28617), (89, 28615), (89, 28616), (1686, 28686), (1687, 28686), (1687, 28687), (1687, 28688), (1701, 28690), (1701, 28691), (1701, 28692), (1702, 28688), (1702, 28689)]
+exit_code: 0
+
+[6/34] python3 sweep_check.py
+sweep candidates 9433 hits 1031
+match 1031 missing 0 extra 0
+MATCH
+exit_code: 0
+
+[7/34] python3 sat_check.py
+sat candidates 9433 hits 1031
+exit_code: 0
+
+[8/34] python3 independent_check.py
+independent rows 1440
+exit_code: 0
+
+[9/34] python3 aabb.py
+Counter({('main-main', True): 144023, ('nonmain-nonmain', True): 88320, ('nonmain-nonmain', False): 63969, ('main-main', False): 30020, ('main-nonmain', False): 9433})
+exit_code: 0
+
+[10/34] python3 shared_pairs.py
+37574 232343 Counter({1: 176318, 2: 56025})
+exit_code: 0
+
+[11/34] python3 shared_coordinate_audit.py
+vertices 19125
+faces 37574
+unique_exact_coordinates 18489
+coordinate_shared_pairs 279879
+coordinate_shared_common_1 223198
+coordinate_shared_common_2 56681
+coordinate_shared_common_3 0
+index_shared_pairs 232343
+index_shared_common_1 176318
+index_shared_common_2 56025
+index_shared_common_3 0
+coordinate_only_pairs 47536
+coordinate_only_common_1 47536
+coordinate_only_common_2 0
+coordinate_only_common_3 0
+index_shared_not_coordinate_shared 0
+duplicate_coordinate_degenerate_faces 656
+geometric_zero_area_faces 656
+geometric_zero_area_without_duplicate_coordinate 0
+exit_code: 0
+
+[12/34] python3 shared_coordinate_audit_check.py
+independent_coordinate_shared_pairs 279879
+independent_index_shared_pairs 232343
+independent_coordinate_only_pairs 47536
+duplicate_coordinate_degenerate_faces 656
+geometric_zero_area_faces 656
+missing 0 extra 0 value_mismatches 0
+coordinate_only_missing 0 coordinate_only_extra 0 coordinate_only_value_mismatches 0
+duplicate_rows 0 duplicate_coordinate_only_rows 0
+MATCH
+exit_code: 0
+
+[13/34] python3 coordinate_only_classification.py
+coordinate_only_pairs 47536
+point_only 47536
+segment_overlap 0
+area_overlap 0
+unresolved 0
+segment_segment 11720
+segment_triangle 12048
+triangle_segment 12048
+triangle_triangle 11720
+main_main 0
+main_nonmain 0
+nonmain_main 0
+nonmain_nonmain 47536
+coplanar_or_collinear 0
+not_coplanar_or_collinear 47536
+exit_code: 0
+
+[14/34] python3 coordinate_only_classification_check.py
+independent_pairs 47536
+independent_point_only 47536
+independent_segment_overlap 0
+independent_area_overlap 0
+independent_unresolved 0
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[15/34] python3 all_mesh_candidates.py
+faces 37574
+aabb_candidates 335765
+main_main 174043
+main_nonmain 9433
+nonmain_nonmain 152289
+index_shared_not_fully_classified 232343
+coordinate_only_classified_point_only 47536
+no_common_coordinate_unclassified 55886
+main_main_no_common_coordinate 30020
+main_nonmain_no_common_coordinate 9433
+nonmain_nonmain_no_common_coordinate 16433
+exit_code: 0
+
+[16/34] python3 all_mesh_candidates_check.py
+independent_aabb_candidates 335765
+independent_no_common_coordinate_unclassified 55886
+missing 0 extra 0 mismatches 0
+existing_missing 0 existing_extra 0 existing_mismatches 0
+duplicate_rows 0 existing_duplicate_rows 0
+MATCH
+exit_code: 0
+
+[17/34] python3 remaining_candidates_classification.py
+remaining_candidate_pairs 288229
+no_intersection 54425
+point_only 175664
+segment_overlap 58140
+area_overlap 0
+unresolved 0
+segment_segment 656
+segment_triangle 1768
+triangle_segment 1832
+triangle_triangle 283973
+main_main 174043
+main_nonmain 9433
+nonmain_main 0
+nonmain_nonmain 104753
+coplanar_or_collinear 5803
+not_coplanar_or_collinear 282426
+degenerate_involved 4256
+degenerate_not_involved 283973
+prior_status_classification:index_shared_not_fully_classified:point_only 175652
+prior_status_classification:index_shared_not_fully_classified:segment_overlap 56691
+prior_status_classification:no_common_coordinate_unclassified:no_intersection 54425
+prior_status_classification:no_common_coordinate_unclassified:point_only 12
+prior_status_classification:no_common_coordinate_unclassified:segment_overlap 1449
+region_classification:main-main:no_intersection 30011
+region_classification:main-main:point_only 110406
+region_classification:main-main:segment_overlap 33626
+region_classification:main-nonmain:no_intersection 8402
+region_classification:main-nonmain:segment_overlap 1031
+region_classification:nonmain-nonmain:no_intersection 16012
+region_classification:nonmain-nonmain:point_only 65258
+region_classification:nonmain-nonmain:segment_overlap 23483
+exit_code: 0
+
+[18/34] python3 remaining_candidates_classification_check.py
+independent_pairs 288229
+independent_no_intersection 54425
+independent_point_only 175664
+independent_segment_overlap 58140
+independent_area_overlap 0
+independent_unresolved 0
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[19/34] python3 segment_overlap_cause.py
+segment_overlap_pairs 58140
+ordinary_shared_edge 56025
+nonordinary_segment_overlap 2115
+shared1_two_coordinates 656
+shared1_one_coordinate 10
+no_common_coordinate 1449
+other 0
+nonordinary_clusters 41
+exit_code: 0
+
+[20/34] python3 segment_overlap_cause_check.py
+independent_segment_overlap_pairs 58140
+independent_nonordinary_clusters 41
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[21/34] python3 cluster_geometry.py
+nonordinary_pairs 2115
+clusters 41
+priority_409_pairs 409
+priority_409_foot_leg 364
+priority_409_face_face 45
+exit_code: 0
+
+[22/34] python3 cluster_geometry_check.py
+independent_clusters 41
+independent_nonordinary_pairs 2115
+intersection_point_count_distribution {2: 2115}
+pairs_with_vertex_endpoint 666
+priority_409_pairs 409
+priority_409_foot_leg 364
+priority_409_face_face 45
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[23/34] python3 segment_length_direction.py
+segments 2115
+clusters 41
+length_min 0.000005947
+length_max 0.116454871
+length_mean 0.013180923
+length_median 0.005000992
+priority_409_foot_leg 364 0.004935759
+priority_409_face_face 45 0.001801346
+exit_code: 0
+
+[24/34] python3 segment_length_direction_check.py
+independent_clusters 41
+summary_missing 0 summary_extra 0 summary_mismatches 0
+summary_duplicate_rows 0
+priority_409_foot_leg 364 0.004935759
+priority_409_face_face 45 0.001801346
+independent_segments 2115
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[25/34] python3 priority409_endpoint.py
+priority_409_pairs 409
+priority_409_foot_leg 364
+priority_409_face_face 45
+face_face edge/edge;edge/edge 5
+face_face edge/face_interior;edge/face_interior 2
+face_face edge/face_interior;face_interior/edge 8
+face_face face_interior/edge;edge/face_interior 12
+face_face face_interior/edge;face_interior/edge 18
+foot_a_leg_a edge/face_interior;edge/face_interior 18
+foot_a_leg_a edge/face_interior;face_interior/edge 47
+foot_a_leg_a face_interior/edge;edge/face_interior 49
+foot_a_leg_a face_interior/edge;face_interior/edge 70
+foot_b_leg_b edge/face_interior;edge/face_interior 22
+foot_b_leg_b edge/face_interior;face_interior/edge 45
+foot_b_leg_b face_interior/edge;edge/face_interior 43
+foot_b_leg_b face_interior/edge;face_interior/edge 70
+exit_code: 0
+
+[26/34] python3 priority409_endpoint_check.py
+independent_priority_409_pairs 409
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+summary_missing 0 summary_extra 0 summary_mismatches 0
+summary_duplicate_rows 0
+MATCH
+exit_code: 0
+
+[27/34] python3 priority409_endpoint_exact.py
+priority_409_pairs 409
+endpoint_records 818
+face_face edge/edge;edge/edge 5
+face_face edge/face_interior;edge/face_interior 2
+face_face edge/face_interior;face_interior/edge 8
+face_face face_interior/edge;edge/face_interior 12
+face_face face_interior/edge;face_interior/edge 18
+foot_a_leg_a edge/face_interior;edge/face_interior 18
+foot_a_leg_a edge/face_interior;face_interior/edge 47
+foot_a_leg_a face_interior/edge;edge/face_interior 49
+foot_a_leg_a face_interior/edge;face_interior/edge 70
+foot_b_leg_b edge/face_interior;edge/face_interior 22
+foot_b_leg_b edge/face_interior;face_interior/edge 45
+foot_b_leg_b face_interior/edge;edge/face_interior 43
+foot_b_leg_b face_interior/edge;face_interior/edge 70
+exit_code: 0
+
+[28/34] python3 priority409_endpoint_exact_check.py
+independent_priority_409_pairs 409
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+summary_missing 0 summary_extra 0 summary_mismatches 0
+summary_duplicate_rows 0
+MATCH
+exit_code: 0
+
+[29/34] python3 priority409_connectivity.py
+priority_409_segments 409
+unique_endpoints 410
+connected_components 5
+degree_distribution 1:2;2:408
+shared_endpoints 408
+max_degree 2
+exit_code: 0
+
+[30/34] python3 priority409_connectivity_check.py
+independent_scopes 13
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+MATCH
+exit_code: 0
+
+[31/34] python3 priority409_traversal.py
+components 5
+traversed_segments 409
+unused_segments 0
+1 foot_a_leg_a 184 184 true
+2 face_face 20 20 true
+3 face_face 5 6 false
+4 foot_b_leg_b 180 180 true
+5 face_face 20 20 true
+exit_code: 0
+
+[32/34] python3 priority409_traversal_check.py
+independent_components 5
+missing 0 extra 0 mismatches 0
+duplicate_rows 0
+summary_missing 0 summary_extra 0 summary_mismatches 0
+summary_duplicate_rows 0
+MATCH
+exit_code: 0
+
+[33/34] python3 priority409_adjacency.py
+correspondence_rows 409
+adjacency_rows 408
+1 foot_a_leg_a 184 184 true shared_faces_1_shared_vertices_5_shared_edges_4:184
+2 face_face 20 20 true shared_faces_1_shared_vertices_5_shared_edges_4:20
+3 face_face 5 4 false shared_faces_0_shared_vertices_4_shared_edges_2:4
+4 foot_b_leg_b 180 180 true shared_faces_1_shared_vertices_5_shared_edges_4:180
+5 face_face 20 20 true shared_faces_1_shared_vertices_5_shared_edges_4:20
+exit_code: 0
+
+[34/34] python3 priority409_adjacency_check.py
+priority409-segment-face-correspondence.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-traversal-adjacency.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+priority409-traversal-adjacency-summary.csv missing 0 extra 0 mismatches 0 duplicate_rows 0
+MATCH
+exit_code: 0
+
+SHA256SUMS.txt lists the other 87 submitted files; the checksum file itself is excluded.
