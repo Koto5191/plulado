@@ -1,0 +1,13 @@
+metric,value
+correspondence_records,1652
+unique_undirected_edges,826
+both_ends_recorded_edges,826
+one_sided_edges,0
+same_direction_duplicate_edges,0
+boundary_edges,416
+shared_edges,410
+unclassified_edges,0
+boundary_set_size,416
+shared_set_size,410
+expected_total_edges,826
+total_matches_expected,1
