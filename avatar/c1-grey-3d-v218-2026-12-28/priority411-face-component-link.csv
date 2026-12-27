@@ -1,0 +1,11 @@
+component_index,face_count,vertex_count,open_vertices,closed_vertices,path_vertices,cycle_vertices,other_vertices,link_vertex_total,link_edge_total,link_component_total
+1,66,66,66,0,66,0,0,264,198,66
+2,66,66,66,0,66,0,0,264,198,66
+3,116,116,116,0,116,0,0,464,348,116
+4,114,114,114,0,114,0,0,456,342,114
+5,6,7,6,1,6,1,0,24,18,7
+6,6,7,6,1,6,1,0,24,18,7
+7,14,14,14,0,14,0,0,56,42,14
+8,14,14,14,0,14,0,0,56,42,14
+9,5,7,7,0,7,0,0,22,15,7
+10,5,7,7,0,7,0,0,22,15,7
