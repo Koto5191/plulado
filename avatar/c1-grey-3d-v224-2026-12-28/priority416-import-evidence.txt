@@ -1,0 +1,50 @@
+priority416 import side-effect raw evidence
+started_at_utc: 2026-12-28T01:56:43.843990+00:00
+time_method: datetime.now(timezone.utc) microsecond precision; mtime from os.stat st_mtime_ns
+
+action_1: import CASES from priority414_classifier_tests
+action_1_command: python3 -c "from priority414_classifier_tests import CASES" (executed in-process below)
+action_1_before_recorded_at_utc: 2026-12-28T01:56:43.844087+00:00
+action_1_before_file: priority414-classifier-tests.csv
+action_1_before_sha256: 8f6872a5c9107a1a2b925ad6a51da8f0c764174a7e133cb029efbf1e5f4172f9
+action_1_before_mtime_ns: 1798423003049105857
+action_1_before_mtime_utc: 2026-12-28T01:56:43.049106+00:00
+action_1_before_size_bytes: 3202
+action_1_imported_cases: 18
+action_1_after_recorded_at_utc: 2026-12-28T01:56:44.306766+00:00
+action_1_after_file: priority414-classifier-tests.csv
+action_1_after_sha256: 8f6872a5c9107a1a2b925ad6a51da8f0c764174a7e133cb029efbf1e5f4172f9
+action_1_after_mtime_ns: 1798423003049105857
+action_1_after_mtime_utc: 2026-12-28T01:56:43.049106+00:00
+action_1_after_size_bytes: 3202
+action_1_sha256_unchanged: true
+action_1_mtime_unchanged: true
+
+action_2: run priority415 invariance tests alone (formal step 141 command)
+action_2_command: python3 priority415_invariance_tests.py
+action_2_before_recorded_at_utc: 2026-12-28T01:56:44.306812+00:00
+action_2_before_file: priority414-classifier-tests.csv
+action_2_before_sha256: 8f6872a5c9107a1a2b925ad6a51da8f0c764174a7e133cb029efbf1e5f4172f9
+action_2_before_mtime_ns: 1798423003049105857
+action_2_before_mtime_utc: 2026-12-28T01:56:43.049106+00:00
+action_2_before_size_bytes: 3202
+action_2_exit_code: 0
+action_2_stdout: vertex_order planned 648 executed 648 passed 648
+action_2_stdout: input_swap planned 36 executed 36 passed 36
+action_2_stdout: translation planned 54 executed 54 passed 54
+action_2_stdout: axis_transform planned 864 executed 864 passed 864
+action_2_stdout: total 1602 all_match 1602 mismatches 0
+action_2_stdout: MATCH
+action_2_after_recorded_at_utc: 2026-12-28T01:56:45.026491+00:00
+action_2_after_file: priority414-classifier-tests.csv
+action_2_after_sha256: 8f6872a5c9107a1a2b925ad6a51da8f0c764174a7e133cb029efbf1e5f4172f9
+action_2_after_mtime_ns: 1798423003049105857
+action_2_after_mtime_utc: 2026-12-28T01:56:43.049106+00:00
+action_2_after_size_bytes: 3202
+action_2_sha256_unchanged: true
+action_2_mtime_unchanged: true
+
+finished_at_utc: 2026-12-28T01:56:45.026505+00:00
+all_unchanged: true
+note: unchanged mtime alone does not prove no write occurred; this evidence is to be judged together with the code structure (test execution and CSV writing only under __main__).
+note: the SHA256 of this evidence file itself is recorded in SHA256SUMS.txt.
