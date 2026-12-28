@@ -1,0 +1,12 @@
+item,count
+theoretical_pairs,339854208
+processed_pairs,339854208
+block_missing_pairs,0
+block_duplicate_pairs,0
+aabb_candidates,9433
+proper_crossing,1031
+coplanar_overlap,0
+touching_only,0
+no_intersection,8402
+degenerate_involved_true,64
+degenerate_involved_false,9369
