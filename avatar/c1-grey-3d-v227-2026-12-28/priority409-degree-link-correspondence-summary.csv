@@ -1,0 +1,10 @@
+metric,value
+vertices,418
+open_vertices,416
+closed_vertices,2
+total_match_vertices,418
+shared_match_vertices,2
+boundary_match_vertices,418
+open_all_match,0
+closed_all_match,2
+mismatches,416
