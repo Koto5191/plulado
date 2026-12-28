@@ -1,0 +1,7 @@
+comparison,old_rows,new_only,old_only,common
+main_main_candidates_vs_old_aabb,174043,0,0,174043
+main_main_hit_vs_old_classified_hit,144032,0,0,144032
+main_main_no_vs_old_classified_no,30011,0,0,30011
+nonmain_nonmain_candidates_vs_old_aabb,152289,0,0,152289
+nonmain_nonmain_hit_vs_old_classified_hit,136277,0,0,136277
+nonmain_nonmain_no_vs_old_classified_no,16012,0,0,16012
