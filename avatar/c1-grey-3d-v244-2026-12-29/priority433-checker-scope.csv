@@ -1,0 +1,7 @@
+area,automatically_checked_in_v238,not_automatically_checked_in_v238,v244_additional_check
+dimension0_36,"row count, order correspondence, 33 verified, 3 impossible, bad pairs impossible","coordinate recomputation (done in v237, not v238)",duplicate check
+dimension1_25,row count only,"21/4 breakdown, duplicates, per-pair attributes",duplicate and 21/4 breakdown assert
+v233_26,"row count, dimension set -1/0/1/2",per-case geometry (done in v233),none beyond count
+seven_pairs,row count only,per-pair dimension/position/endpoint attributes,columns recorded: case;face1;face2;spec_dimension;spec_relative_interior_position;length_positive;endpoint1_positions;endpoint2_positions;main_label;checker_label
+spec_terms,segment_interior/segment_endpoint/point_itself/lexicographic present,full mechanical spec-to-CSV matching,none; manual audit separate
+assert_count_v238,11,exit 0 does not prove unchecked items,scope separated in this table
