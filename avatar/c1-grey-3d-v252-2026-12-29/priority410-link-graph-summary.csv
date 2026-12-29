@@ -1,0 +1,12 @@
+metric,value
+vertices,418
+open_vertices,416
+closed_vertices,2
+path_vertices,416
+cycle_vertices,2
+other_vertices,0
+total_components,418
+total_self_loops,0
+total_duplicate_edges,0
+total_isolated_vertices,0
+total_degree3plus_vertices,0
