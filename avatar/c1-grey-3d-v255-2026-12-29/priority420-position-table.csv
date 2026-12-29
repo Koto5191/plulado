@@ -1,0 +1,7 @@
+dimension,relative_interior_position,definition,endpoint_attribute
+-1,empty,no common point,none
+0,point,single common point; position per triangle recorded,interior/edge/vertex per triangle
+1,interior/interior,"positive-length segment, relative interior in both interiors",interior/edge/vertex per endpoint per triangle
+1,interior/boundary,"positive-length segment, relative interior in one interior and on the other boundary",interior/edge/vertex per endpoint per triangle
+1,boundary/boundary,"positive-length segment, relative interior on both boundaries",interior/edge/vertex per endpoint per triangle
+2,area,"positive-area overlap, coplanar",overlap polygon vertices
