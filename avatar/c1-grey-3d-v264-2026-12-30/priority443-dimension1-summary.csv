@@ -1,0 +1,7 @@
+check,result
+combinations_total,25
+realizable_recomputed_exact,21
+impossible_individually_reviewed,4
+ab_swap_exact,21
+existing_evidence_exact,21
+status,verified
