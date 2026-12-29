@@ -1,0 +1,26 @@
+endpoint_ordered_pair,status,evidence
+interior/edge,realizable,interior/edge;edge/edge
+interior/vertex,realizable,interior/vertex;edge/edge
+edge/interior,realizable,edge/interior;edge/edge
+vertex/interior,realizable,vertex/interior;edge/edge
+edge/edge,realizable,edge/edge;vertex/vertex
+edge/vertex,realizable,edge/vertex;edge/vertex
+vertex/edge,realizable,vertex/edge;vertex/edge
+vertex/vertex,realizable,vertex/vertex;vertex/vertex
+interior/segment_endpoint,realizable,interior/segment_endpoint;interior/segment_endpoint
+edge/segment_endpoint,realizable,edge/segment_endpoint;interior/segment_endpoint
+vertex/segment_endpoint,realizable,vertex/segment_endpoint;interior/segment_endpoint
+edge/segment_interior,realizable,interior/segment_endpoint;edge/segment_interior
+vertex/segment_interior,realizable,vertex/segment_interior;edge/segment_endpoint
+segment_endpoint/interior,realizable,segment_endpoint/interior;segment_endpoint/interior
+segment_endpoint/edge,realizable,segment_endpoint/edge;segment_endpoint/interior
+segment_endpoint/vertex,realizable,segment_endpoint/vertex;segment_endpoint/interior
+segment_interior/edge,realizable,segment_endpoint/interior;segment_interior/edge
+segment_interior/vertex,realizable,segment_interior/vertex;segment_endpoint/edge
+segment_interior/segment_endpoint,realizable,segment_interior/segment_endpoint;segment_endpoint/segment_interior
+segment_endpoint/segment_interior,realizable,segment_endpoint/segment_interior;segment_interior/segment_endpoint
+segment_endpoint/segment_endpoint,realizable,segment_endpoint/segment_endpoint;segment_endpoint/segment_endpoint
+interior/interior,impossible_by_geometry,endpoint interior-like on both sides would allow extension
+interior/segment_interior,impossible_by_geometry,endpoint interior-like on both sides would allow extension
+segment_interior/interior,impossible_by_geometry,endpoint interior-like on both sides would allow extension
+segment_interior/segment_interior,impossible_by_geometry,endpoint interior-like on both sides would allow extension
