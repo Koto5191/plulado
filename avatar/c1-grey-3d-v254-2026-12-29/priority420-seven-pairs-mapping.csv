@@ -1,0 +1,8 @@
+case,face1,face2,spec_dimension,spec_relative_interior_position,length_positive,endpoint1_positions,endpoint2_positions,main_label,checker_label
+pair1,37398,37421,1,interior/interior,true,edge/edge,edge/edge,touching_only,proper_crossing
+pair2,37399,37420,1,interior/interior,true,edge/edge,edge/edge,touching_only,proper_crossing
+pair3,37400,37419,1,interior/interior,true,edge/edge,edge/edge,touching_only,proper_crossing
+pair4,37401,37418,1,interior/interior,true,edge/edge,vertex/vertex,touching_only,proper_crossing
+pair5,37411,37424,1,interior/interior,true,vertex/vertex,edge/edge,touching_only,proper_crossing
+pair6,37412,37423,1,interior/interior,true,edge/edge,edge/edge,touching_only,proper_crossing
+pair7,37413,37422,1,interior/interior,true,edge/edge,edge/edge,touching_only,proper_crossing
