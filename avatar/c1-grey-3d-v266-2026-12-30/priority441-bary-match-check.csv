@@ -1,0 +1,8 @@
+pair_no,face1,face2,bary_match_face1,bary_match_face2,endpoint_bary_match,status
+1,37398,37421,exact,exact,exact,verified
+2,37399,37420,exact,exact,exact,verified
+3,37400,37419,exact,exact,exact,verified
+4,37401,37418,exact,exact,exact,verified
+5,37411,37424,exact,exact,exact,verified
+6,37412,37423,exact,exact,exact,verified
+7,37413,37422,exact,exact,exact,verified
