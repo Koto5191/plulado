@@ -1,0 +1,8 @@
+check,result,detail
+dim1_25_correspondence,pass,"base 25, recheck 21, impossible 4, no overlap/missing"
+dim1_21_status,pass,21 realizable/verified/dimension1
+dim1_21_endpoint_attributes,pass,"ordered pair appears as endpoint1 or endpoint2 attributes for all 21 (19 at endpoint1, 2 at endpoint2)"
+dim1_21_evidence_abswap,pass,existing evidence and A/B swap exact for all 21
+dim1_4_impossible,pass,4 impossible_by_geometry with individual extension review
+cross_7_names_unique,pass,dimension0_36_rows_recheck_correspond;dimension0_33_verified_3_impossible;dimension1_25_endpoint_pairs;v233_26_cases_dimensions_-1_0_1_2;seven_pairs_dimension1_interior_interior;spec_terms_present;no_unverified_claimed_verified
+cross_7_results_individual,pass,all 7 check names and results match expected individually
