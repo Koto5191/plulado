@@ -1,0 +1,3 @@
+# A06 individual confirmation v256
+
+Seven pairs individually read across v224 geometry/comparison, v240 correspondence, v226 mapping and v241 decision paths. Face order preserved; endpoint1 lexicographically before endpoint2; endpoint attributes trace from v224 barycentric sign patterns (two zeros=vertex, one zero=edge) through v240/v226 notation without face reversal. Main label touching_only and checker label proper_crossing originate in v224 comparison and v241 decision-path records. Automatic correspondence and individual reading are separated. Label correctness unresolved; formal adoption pending; no shape/classifier/specification/existing-record change.
