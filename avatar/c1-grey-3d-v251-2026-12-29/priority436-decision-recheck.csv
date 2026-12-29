@@ -1,0 +1,8 @@
+pair_no,face1,face2,midpoint_barycentric,main_edge_tests,status
+1,37398,37421,positive_sum1;positive_sum1,6_tests_touch_none,verified
+2,37399,37420,positive_sum1;positive_sum1,6_tests_touch_none,verified
+3,37400,37419,positive_sum1;positive_sum1,6_tests_touch_none,verified
+4,37401,37418,positive_sum1;positive_sum1,6_tests_touch_none,verified
+5,37411,37424,positive_sum1;positive_sum1,6_tests_touch_none,verified
+6,37412,37423,positive_sum1;positive_sum1,6_tests_touch_none,verified
+7,37413,37422,positive_sum1;positive_sum1,6_tests_touch_none,verified
