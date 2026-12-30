@@ -1,0 +1,5 @@
+item,v258,v259,v260,expected,result,mutated_values,mutated_result,judgment_scope
+spec_terms_present,unconfirmed,source_confirmed,source_confirmed,unconfirmed|source_confirmed|source_confirmed,history_consistent,unconfirmed|source_confirmed|unconfirmed,mismatch,v258-v259-v260 expected history
+no_unverified_claimed_verified,unconfirmed,source_unconfirmed,source_unconfirmed,unconfirmed|source_unconfirmed|source_unconfirmed,history_consistent,unconfirmed|source_unconfirmed|not_found,mismatch,v258-v259-v260 expected history
+a04_individual,not_completed,not_completed,not_completed,not_completed|not_completed|not_completed,history_consistent,not_completed|not_completed|not_found,mismatch,v258-v259-v260 expected history
+separation,separated,separated,separated,separated|separated|separated,history_consistent,separated|separated|not_found,mismatch,v258-v259-v260 expected history
