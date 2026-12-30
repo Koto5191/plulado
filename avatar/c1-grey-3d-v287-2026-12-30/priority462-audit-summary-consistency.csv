@@ -1,0 +1,122 @@
+version,item,summary_value,actual_value,verdict,basis,reason
+v258,heading_version,v258,v258,match,AUDIT_SUMMARY first heading vs folder version,
+v258,obj_name,c1-grey-3d-v258.obj,c1-grey-3d-v258.obj,match,identity OBJ name vs folder version,
+v258,submitted_files,491,491,match,identity submitted count vs README submitted count,
+v258,sha_targets,490,490,match,identity SHA count vs README SHA count,
+v258,runlog_reference_version,v258,v258,match,identity run.log reference vs folder version,
+v258,identity_step_wording,178,178,match,identity step-count wording vs run.log header count,
+v258,reproduction_step_wording,178,178,match,Reproduction step-count wording vs run.log header count,
+v258,reproduction_step_range,178,178,match,Reproduction steps 1-N vs run.log header count,
+v258,identity_vs_reproduction_steps,178,178,match,identity step wording vs Reproduction step wording in same file,
+v258,readme_title_version,v258,v258,match,README title vs folder version,
+v258,readme_command_count,178,178,match,README numbered commands vs run.log header count,
+v259,heading_version,v259,v259,match,AUDIT_SUMMARY first heading vs folder version,
+v259,obj_name,c1-grey-3d-v259.obj,c1-grey-3d-v259.obj,match,identity OBJ name vs folder version,
+v259,submitted_files,495,495,match,identity submitted count vs README submitted count,
+v259,sha_targets,494,494,match,identity SHA count vs README SHA count,
+v259,runlog_reference_version,v259,v259,match,identity run.log reference vs folder version,
+v259,identity_step_wording,179,179,match,identity step-count wording vs run.log header count,
+v259,reproduction_step_wording,179,179,match,Reproduction step-count wording vs run.log header count,
+v259,reproduction_step_range,179,179,match,Reproduction steps 1-N vs run.log header count,
+v259,identity_vs_reproduction_steps,179,179,match,identity step wording vs Reproduction step wording in same file,
+v259,readme_title_version,v259,v259,match,README title vs folder version,
+v259,readme_command_count,179,179,match,README numbered commands vs run.log header count,
+v260,heading_version,v259,v260,mismatch,AUDIT_SUMMARY first heading vs folder version,undetermined
+v260,obj_name,c1-grey-3d-v260.obj,c1-grey-3d-v260.obj,match,identity OBJ name vs folder version,
+v260,submitted_files,499,499,match,identity submitted count vs README submitted count,
+v260,sha_targets,498,498,match,identity SHA count vs README SHA count,
+v260,runlog_reference_version,v259,v260,mismatch,identity run.log reference vs folder version,undetermined
+v260,identity_step_wording,180,180,match,identity step-count wording vs run.log header count,
+v260,reproduction_step_wording,180,180,match,Reproduction step-count wording vs run.log header count,
+v260,reproduction_step_range,180,180,match,Reproduction steps 1-N vs run.log header count,
+v260,identity_vs_reproduction_steps,180,180,match,identity step wording vs Reproduction step wording in same file,
+v260,readme_title_version,v260,v260,match,README title vs folder version,
+v260,readme_command_count,180,180,match,README numbered commands vs run.log header count,
+v261,heading_version,v259,v261,mismatch,AUDIT_SUMMARY first heading vs folder version,undetermined
+v261,obj_name,c1-grey-3d-v261.obj,c1-grey-3d-v261.obj,match,identity OBJ name vs folder version,
+v261,submitted_files,503,503,match,identity submitted count vs README submitted count,
+v261,sha_targets,502,502,match,identity SHA count vs README SHA count,
+v261,runlog_reference_version,v259,v261,mismatch,identity run.log reference vs folder version,undetermined
+v261,identity_step_wording,181,181,match,identity step-count wording vs run.log header count,
+v261,reproduction_step_wording,181,181,match,Reproduction step-count wording vs run.log header count,
+v261,reproduction_step_range,181,181,match,Reproduction steps 1-N vs run.log header count,
+v261,identity_vs_reproduction_steps,181,181,match,identity step wording vs Reproduction step wording in same file,
+v261,readme_title_version,v261,v261,match,README title vs folder version,
+v261,readme_command_count,181,181,match,README numbered commands vs run.log header count,
+v262,heading_version,v259,v262,mismatch,AUDIT_SUMMARY first heading vs folder version,undetermined
+v262,obj_name,c1-grey-3d-v262.obj,c1-grey-3d-v262.obj,match,identity OBJ name vs folder version,
+v262,submitted_files,507,507,match,identity submitted count vs README submitted count,
+v262,sha_targets,506,506,match,identity SHA count vs README SHA count,
+v262,runlog_reference_version,v259,v262,mismatch,identity run.log reference vs folder version,undetermined
+v262,identity_step_wording,182,182,match,identity step-count wording vs run.log header count,
+v262,reproduction_step_wording,182,182,match,Reproduction step-count wording vs run.log header count,
+v262,reproduction_step_range,182,182,match,Reproduction steps 1-N vs run.log header count,
+v262,identity_vs_reproduction_steps,182,182,match,identity step wording vs Reproduction step wording in same file,
+v262,readme_title_version,v262,v262,match,README title vs folder version,
+v262,readme_command_count,182,182,match,README numbered commands vs run.log header count,
+v263,heading_version,v259,v263,mismatch,AUDIT_SUMMARY first heading vs folder version,undetermined
+v263,obj_name,c1-grey-3d-v263.obj,c1-grey-3d-v263.obj,match,identity OBJ name vs folder version,
+v263,submitted_files,511,511,match,identity submitted count vs README submitted count,
+v263,sha_targets,510,510,match,identity SHA count vs README SHA count,
+v263,runlog_reference_version,v259,v263,mismatch,identity run.log reference vs folder version,undetermined
+v263,identity_step_wording,183,183,match,identity step-count wording vs run.log header count,
+v263,reproduction_step_wording,183,183,match,Reproduction step-count wording vs run.log header count,
+v263,reproduction_step_range,183,183,match,Reproduction steps 1-N vs run.log header count,
+v263,identity_vs_reproduction_steps,183,183,match,identity step wording vs Reproduction step wording in same file,
+v263,readme_title_version,v263,v263,match,README title vs folder version,
+v263,readme_command_count,183,183,match,README numbered commands vs run.log header count,
+v264,heading_version,v259,v264,mismatch,AUDIT_SUMMARY first heading vs folder version,undetermined
+v264,obj_name,c1-grey-3d-v264.obj,c1-grey-3d-v264.obj,match,identity OBJ name vs folder version,
+v264,submitted_files,515,515,match,identity submitted count vs README submitted count,
+v264,sha_targets,514,514,match,identity SHA count vs README SHA count,
+v264,runlog_reference_version,v259,v264,mismatch,identity run.log reference vs folder version,undetermined
+v264,identity_step_wording,184,184,match,identity step-count wording vs run.log header count,
+v264,reproduction_step_wording,184,184,match,Reproduction step-count wording vs run.log header count,
+v264,reproduction_step_range,184,184,match,Reproduction steps 1-N vs run.log header count,
+v264,identity_vs_reproduction_steps,184,184,match,identity step wording vs Reproduction step wording in same file,
+v264,readme_title_version,v264,v264,match,README title vs folder version,
+v264,readme_command_count,184,184,match,README numbered commands vs run.log header count,
+v265,heading_version,v259,v265,mismatch,AUDIT_SUMMARY first heading vs folder version,undetermined
+v265,obj_name,c1-grey-3d-v265.obj,c1-grey-3d-v265.obj,match,identity OBJ name vs folder version,
+v265,submitted_files,519,519,match,identity submitted count vs README submitted count,
+v265,sha_targets,518,518,match,identity SHA count vs README SHA count,
+v265,runlog_reference_version,v259,v265,mismatch,identity run.log reference vs folder version,undetermined
+v265,identity_step_wording,184,185,mismatch,identity step-count wording vs run.log header count,undetermined
+v265,reproduction_step_wording,185,185,match,Reproduction step-count wording vs run.log header count,
+v265,reproduction_step_range,185,185,match,Reproduction steps 1-N vs run.log header count,
+v265,identity_vs_reproduction_steps,184,185,mismatch,identity step wording vs Reproduction step wording in same file,undetermined
+v265,readme_title_version,v265,v265,match,README title vs folder version,
+v265,readme_command_count,185,185,match,README numbered commands vs run.log header count,
+v266,heading_version,v259,v266,mismatch,AUDIT_SUMMARY first heading vs folder version,undetermined
+v266,obj_name,c1-grey-3d-v266.obj,c1-grey-3d-v266.obj,match,identity OBJ name vs folder version,
+v266,submitted_files,523,523,match,identity submitted count vs README submitted count,
+v266,sha_targets,522,522,match,identity SHA count vs README SHA count,
+v266,runlog_reference_version,v259,v266,mismatch,identity run.log reference vs folder version,undetermined
+v266,identity_step_wording,184,186,mismatch,identity step-count wording vs run.log header count,undetermined
+v266,reproduction_step_wording,186,186,match,Reproduction step-count wording vs run.log header count,
+v266,reproduction_step_range,186,186,match,Reproduction steps 1-N vs run.log header count,
+v266,identity_vs_reproduction_steps,184,186,mismatch,identity step wording vs Reproduction step wording in same file,undetermined
+v266,readme_title_version,v266,v266,match,README title vs folder version,
+v266,readme_command_count,186,186,match,README numbered commands vs run.log header count,
+v267,heading_version,v259,v267,mismatch,AUDIT_SUMMARY first heading vs folder version,undetermined
+v267,obj_name,c1-grey-3d-v267.obj,c1-grey-3d-v267.obj,match,identity OBJ name vs folder version,
+v267,submitted_files,527,527,match,identity submitted count vs README submitted count,
+v267,sha_targets,526,526,match,identity SHA count vs README SHA count,
+v267,runlog_reference_version,v259,v267,mismatch,identity run.log reference vs folder version,undetermined
+v267,identity_step_wording,184,187,mismatch,identity step-count wording vs run.log header count,undetermined
+v267,reproduction_step_wording,187,187,match,Reproduction step-count wording vs run.log header count,
+v267,reproduction_step_range,187,187,match,Reproduction steps 1-N vs run.log header count,
+v267,identity_vs_reproduction_steps,184,187,mismatch,identity step wording vs Reproduction step wording in same file,undetermined
+v267,readme_title_version,v267,v267,match,README title vs folder version,
+v267,readme_command_count,187,187,match,README numbered commands vs run.log header count,
+v268,heading_version,v259,v268,mismatch,AUDIT_SUMMARY first heading vs folder version,undetermined
+v268,obj_name,c1-grey-3d-v268.obj,c1-grey-3d-v268.obj,match,identity OBJ name vs folder version,
+v268,submitted_files,531,531,match,identity submitted count vs README submitted count,
+v268,sha_targets,530,530,match,identity SHA count vs README SHA count,
+v268,runlog_reference_version,v259,v268,mismatch,identity run.log reference vs folder version,undetermined
+v268,identity_step_wording,184,188,mismatch,identity step-count wording vs run.log header count,undetermined
+v268,reproduction_step_wording,188,188,match,Reproduction step-count wording vs run.log header count,
+v268,reproduction_step_range,188,188,match,Reproduction steps 1-N vs run.log header count,
+v268,identity_vs_reproduction_steps,184,188,mismatch,identity step wording vs Reproduction step wording in same file,undetermined
+v268,readme_title_version,v268,v268,match,README title vs folder version,
+v268,readme_command_count,188,188,match,README numbered commands vs run.log header count,
