@@ -1,0 +1,20 @@
+table,check,result,detail
+dimension0,rows_36_unique,pass,36 rows
+dimension0,all_36_combinations,pass,6x6 ordered pairs
+dimension0,status_counts,pass,"{'impossible_by_geometry': 3, 'realizable_example': 33}"
+dimension0,impossible_set,pass,edge/interior;interior/edge;interior/interior
+dimension0_recheck,rows_36_correspond,pass,"36 rows, pair/status correspondence exact"
+dimension0_recheck,recheck_values,pass,"33 verified, 3 impossible_confirmed"
+dimension1,rows_25_unique,pass,25 rows
+dimension1,all_25_combinations,pass,"5x5 ordered pairs, no point_itself"
+dimension1,status_counts,pass,"{'realizable': 21, 'impossible_by_geometry': 4}"
+dim0_dim1,no_confusion,pass,point_itself dim0 only; impossible sets distinct
+v233_cases,rows_26_unique,pass,26 rows
+v233_cases,dimensions_present,pass,"{'-1': 3, '0': 10, '1': 10, '2': 3}"
+v233_cases,endpoint_attributes_only_dim1,pass,endpoint attributes present exactly for dimension 1 cases
+seven_pairs,rows_7,pass,7 rows
+seven_pairs,face_ids,pass,face id pairs in order
+seven_pairs,labels_unresolved,pass,all 7 touching_only/proper_crossing
+seven_pairs,dimension1_interior,pass,dimension 1 interior/interior positive length
+seven_pairs,endpoint_attributes,pass,endpoint attribute pairs in order
+cross_consistency,claims_present,pass,7 checks: dimension0_36_rows_recheck_correspond;dimension0_33_verified_3_impossible;dimension1_25_endpoint_pairs;v233_26_cases_dimensions_-1_0_1_2;seven_pairs_dimension1_interior_interior;spec_terms_present;no_unverified_claimed_verified
