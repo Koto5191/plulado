@@ -1,0 +1,8 @@
+check,result
+dimension0_36_rows_recheck_correspond,pass
+dimension0_33_verified_3_impossible,pass
+dimension1_25_endpoint_pairs,"{'realizable': 21, 'impossible_by_geometry': 4}"
+v233_26_cases_dimensions_-1_0_1_2,pass
+seven_pairs_dimension1_interior_interior,pass
+spec_terms_present,pass
+no_unverified_claimed_verified,pass
