@@ -1,0 +1,129 @@
+version,file,location,item,stated,actual,classification,note
+258,README.md,line 1,readme_title_version,258,258,current,
+258,README.md,numbered list,formal_steps_stated,178,178,current,run.log exit-code-0 count
+258,README.md,submission identity,submitted_files_stated,491,491,current,actual files in folder
+258,README.md,submission identity,sha_targets_stated,490,490,current,
+258,AUDIT_SUMMARY.md,line 1,audit_heading_version,258,258,current,
+258,AUDIT_SUMMARY.md,submission identity,audit_counts_stated,491/490,491/490,current,
+258,AUDIT_SUMMARY.md,reproduction section,audit_steps_stated,178,178,current,
+258,README.md,submission identity,runlog_version_reference,258,258,current,
+258,AUDIT_SUMMARY.md,submission identity line,audit_runlog_reference,v258 one-hundred-seventy-eight-step,v258 178-step,current,
+258,AUDIT_SUMMARY.md,whole file,a04_individual_mention,absent,-,recorded,
+258,AUDIT_SUMMARY.md,whole file,a06_limited_mention,present,-,recorded,
+258,AUDIT_SUMMARY.md,whole file,a13_unresolved_mention,present,-,recorded,
+259,README.md,line 1,readme_title_version,259,259,current,
+259,README.md,numbered list,formal_steps_stated,179,179,current,run.log exit-code-0 count
+259,README.md,submission identity,submitted_files_stated,495,495,current,actual files in folder
+259,README.md,submission identity,sha_targets_stated,494,494,current,
+259,AUDIT_SUMMARY.md,line 1,audit_heading_version,259,259,current,
+259,AUDIT_SUMMARY.md,submission identity,audit_counts_stated,495/494,495/494,current,
+259,AUDIT_SUMMARY.md,reproduction section,audit_steps_stated,179,179,current,
+259,README.md,submission identity,runlog_version_reference,259,259,current,
+259,AUDIT_SUMMARY.md,submission identity line,audit_runlog_reference,v259 one-hundred-seventy-nine-step,v259 179-step,current,
+259,AUDIT_SUMMARY.md,whole file,a04_individual_mention,absent,-,recorded,
+259,AUDIT_SUMMARY.md,whole file,a06_limited_mention,present,-,recorded,
+259,AUDIT_SUMMARY.md,whole file,a13_unresolved_mention,present,-,recorded,
+260,README.md,line 1,readme_title_version,260,260,current,
+260,README.md,numbered list,formal_steps_stated,180,180,current,run.log exit-code-0 count
+260,README.md,submission identity,submitted_files_stated,499,499,current,actual files in folder
+260,README.md,submission identity,sha_targets_stated,498,498,current,
+260,AUDIT_SUMMARY.md,line 1,audit_heading_version,259,260,stale_past_version,heading remains v259
+260,AUDIT_SUMMARY.md,submission identity,audit_counts_stated,499/498,499/498,current,
+260,AUDIT_SUMMARY.md,reproduction section,audit_steps_stated,180,180,current,
+260,README.md,submission identity,runlog_version_reference,260,260,current,
+260,AUDIT_SUMMARY.md,submission identity line,audit_runlog_reference,v259 one-hundred-eighty-step,v260 180-step,stale_past_version,
+260,AUDIT_SUMMARY.md,whole file,a04_individual_mention,present,-,recorded,
+260,AUDIT_SUMMARY.md,whole file,a06_limited_mention,present,-,recorded,
+260,AUDIT_SUMMARY.md,whole file,a13_unresolved_mention,present,-,recorded,
+261,README.md,line 1,readme_title_version,261,261,current,
+261,README.md,numbered list,formal_steps_stated,181,181,current,run.log exit-code-0 count
+261,README.md,submission identity,submitted_files_stated,503,503,current,actual files in folder
+261,README.md,submission identity,sha_targets_stated,502,502,current,
+261,AUDIT_SUMMARY.md,line 1,audit_heading_version,259,261,stale_past_version,heading remains v259
+261,AUDIT_SUMMARY.md,submission identity,audit_counts_stated,503/502,503/502,current,
+261,AUDIT_SUMMARY.md,reproduction section,audit_steps_stated,181,181,current,
+261,README.md,submission identity,runlog_version_reference,261,261,current,
+261,AUDIT_SUMMARY.md,submission identity line,audit_runlog_reference,v259 one-hundred-eighty-one-step,v261 181-step,stale_past_version,
+261,AUDIT_SUMMARY.md,whole file,a04_individual_mention,present,-,recorded,
+261,AUDIT_SUMMARY.md,whole file,a06_limited_mention,present,-,recorded,
+261,AUDIT_SUMMARY.md,whole file,a13_unresolved_mention,present,-,recorded,
+262,README.md,line 1,readme_title_version,262,262,current,
+262,README.md,numbered list,formal_steps_stated,182,182,current,run.log exit-code-0 count
+262,README.md,submission identity,submitted_files_stated,507,507,current,actual files in folder
+262,README.md,submission identity,sha_targets_stated,506,506,current,
+262,AUDIT_SUMMARY.md,line 1,audit_heading_version,259,262,stale_past_version,heading remains v259
+262,AUDIT_SUMMARY.md,submission identity,audit_counts_stated,507/506,507/506,current,
+262,AUDIT_SUMMARY.md,reproduction section,audit_steps_stated,182,182,current,
+262,README.md,submission identity,runlog_version_reference,262,262,current,
+262,AUDIT_SUMMARY.md,submission identity line,audit_runlog_reference,v259 one-hundred-eighty-two-step,v262 182-step,stale_past_version,
+262,AUDIT_SUMMARY.md,whole file,a04_individual_mention,present,-,recorded,
+262,AUDIT_SUMMARY.md,whole file,a06_limited_mention,present,-,recorded,
+262,AUDIT_SUMMARY.md,whole file,a13_unresolved_mention,present,-,recorded,
+263,README.md,line 1,readme_title_version,263,263,current,
+263,README.md,numbered list,formal_steps_stated,183,183,current,run.log exit-code-0 count
+263,README.md,submission identity,submitted_files_stated,511,511,current,actual files in folder
+263,README.md,submission identity,sha_targets_stated,510,510,current,
+263,AUDIT_SUMMARY.md,line 1,audit_heading_version,259,263,stale_past_version,heading remains v259
+263,AUDIT_SUMMARY.md,submission identity,audit_counts_stated,511/510,511/510,current,
+263,AUDIT_SUMMARY.md,reproduction section,audit_steps_stated,183,183,current,
+263,README.md,submission identity,runlog_version_reference,263,263,current,
+263,AUDIT_SUMMARY.md,submission identity line,audit_runlog_reference,v259 one-hundred-eighty-three-step,v263 183-step,stale_past_version,
+263,AUDIT_SUMMARY.md,whole file,a04_individual_mention,present,-,recorded,
+263,AUDIT_SUMMARY.md,whole file,a06_limited_mention,present,-,recorded,
+263,AUDIT_SUMMARY.md,whole file,a13_unresolved_mention,present,-,recorded,
+264,README.md,line 1,readme_title_version,264,264,current,
+264,README.md,numbered list,formal_steps_stated,184,184,current,run.log exit-code-0 count
+264,README.md,submission identity,submitted_files_stated,515,515,current,actual files in folder
+264,README.md,submission identity,sha_targets_stated,514,514,current,
+264,AUDIT_SUMMARY.md,line 1,audit_heading_version,259,264,stale_past_version,heading remains v259
+264,AUDIT_SUMMARY.md,submission identity,audit_counts_stated,515/514,515/514,current,
+264,AUDIT_SUMMARY.md,reproduction section,audit_steps_stated,184,184,current,
+264,README.md,submission identity,runlog_version_reference,264,264,current,
+264,AUDIT_SUMMARY.md,submission identity line,audit_runlog_reference,v259 one-hundred-eighty-four-step,v264 184-step,stale_past_version,
+264,AUDIT_SUMMARY.md,whole file,a04_individual_mention,present,-,recorded,
+264,AUDIT_SUMMARY.md,whole file,a06_limited_mention,present,-,recorded,
+264,AUDIT_SUMMARY.md,whole file,a13_unresolved_mention,present,-,recorded,
+265,README.md,line 1,readme_title_version,265,265,current,
+265,README.md,numbered list,formal_steps_stated,185,185,current,run.log exit-code-0 count
+265,README.md,submission identity,submitted_files_stated,519,519,current,actual files in folder
+265,README.md,submission identity,sha_targets_stated,518,518,current,
+265,AUDIT_SUMMARY.md,line 1,audit_heading_version,259,265,stale_past_version,heading remains v259
+265,AUDIT_SUMMARY.md,submission identity,audit_counts_stated,519/518,519/518,current,
+265,AUDIT_SUMMARY.md,reproduction section,audit_steps_stated,185,185,current,
+265,README.md,submission identity,runlog_version_reference,265,265,current,
+265,AUDIT_SUMMARY.md,submission identity line,audit_runlog_reference,v259 one-hundred-eighty-four-step,v265 185-step,stale_past_version,
+265,AUDIT_SUMMARY.md,whole file,a04_individual_mention,present,-,recorded,
+265,AUDIT_SUMMARY.md,whole file,a06_limited_mention,present,-,recorded,
+265,AUDIT_SUMMARY.md,whole file,a13_unresolved_mention,present,-,recorded,
+266,README.md,line 1,readme_title_version,266,266,current,
+266,README.md,numbered list,formal_steps_stated,186,186,current,run.log exit-code-0 count
+266,README.md,submission identity,submitted_files_stated,523,523,current,actual files in folder
+266,README.md,submission identity,sha_targets_stated,522,522,current,
+266,AUDIT_SUMMARY.md,line 1,audit_heading_version,259,266,stale_past_version,heading remains v259
+266,AUDIT_SUMMARY.md,submission identity,audit_counts_stated,523/522,523/522,current,
+266,AUDIT_SUMMARY.md,reproduction section,audit_steps_stated,186,186,current,
+266,README.md,submission identity,runlog_version_reference,266,266,current,
+266,AUDIT_SUMMARY.md,submission identity line,audit_runlog_reference,v259 one-hundred-eighty-four-step,v266 186-step,stale_past_version,
+266,AUDIT_SUMMARY.md,whole file,a04_individual_mention,present,-,recorded,
+266,AUDIT_SUMMARY.md,whole file,a06_limited_mention,present,-,recorded,
+266,AUDIT_SUMMARY.md,whole file,a13_unresolved_mention,present,-,recorded,
+266,AUDIT_SUMMARY.md,line 1 vs later sections,heading_vs_body,heading v259; body contains v266 counts 523/522/186,-,mixed_current_and_stale,no evidence in file whether stale heading is intentional history or update omission
+266,AUDIT_SUMMARY.md,whole file,stale_reason_evidence,no statement found explaining heading version,-,undetermined,intentional-history vs update-omission cannot be decided from file alone
+258,A04_STATUS_v258.md,whole file,a04_individual_not_completed,present,-,recorded,
+258,A04_STATUS_v258.md,whole file,a13_unresolved,present,-,recorded,
+259,A04_SOURCE_v259.md,whole file,a04_individual_not_completed,present,-,recorded,
+259,A04_SOURCE_v259.md,whole file,a13_unresolved,absent,-,recorded,
+260,A04_STATE_v260.md,whole file,a04_individual_not_completed,present,-,recorded,
+260,A04_STATE_v260.md,whole file,a13_unresolved,present,-,recorded,
+261,A04_COMPARE_v261.md,whole file,a04_individual_not_completed,present,-,recorded,
+261,A04_COMPARE_v261.md,whole file,a13_unresolved,present,-,recorded,
+262,A04_REALCOMPARE_v262.md,whole file,a04_individual_not_completed,present,-,recorded,
+262,A04_REALCOMPARE_v262.md,whole file,a13_unresolved,present,-,recorded,
+263,A04_MUTATION_v263.md,whole file,a04_individual_not_completed,present,-,recorded,
+263,A04_MUTATION_v263.md,whole file,a13_unresolved,present,-,recorded,
+264,A04_EXTRACT_v264.md,whole file,a04_individual_not_completed,present,-,recorded,
+264,A04_EXTRACT_v264.md,whole file,a13_unresolved,present,-,recorded,
+265,A04_FALSEPOSITIVE_v265.md,whole file,a04_individual_not_completed,present,-,recorded,
+265,A04_FALSEPOSITIVE_v265.md,whole file,a13_unresolved,present,-,recorded,
+266,A04_UNCERTAINTY_v266.md,whole file,a04_individual_not_completed,present,-,recorded,
+266,A04_UNCERTAINTY_v266.md,whole file,a13_unresolved,present,-,recorded,
