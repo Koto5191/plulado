@@ -1,0 +1,8 @@
+region,face1,face2,category,main_relation,checker_relation,degenerate_involved
+nonmain_nonmain,37398,37421,no_shared,touching_only,proper_crossing,false
+nonmain_nonmain,37399,37420,no_shared,touching_only,proper_crossing,false
+nonmain_nonmain,37400,37419,no_shared,touching_only,proper_crossing,false
+nonmain_nonmain,37401,37418,shared_index,touching_only,proper_crossing,false
+nonmain_nonmain,37411,37424,shared_index,touching_only,proper_crossing,false
+nonmain_nonmain,37412,37423,no_shared,touching_only,proper_crossing,false
+nonmain_nonmain,37413,37422,no_shared,touching_only,proper_crossing,false
