@@ -1,0 +1,19 @@
+case_id,triangle_a,triangle_b,expected_relation,expected_degenerate_involved,main_relation,main_degenerate_involved,checker_relation,checker_degenerate_involved,all_match
+proper_crossing_interior,"[(0, 0, 0), (4, 0, 0), (0, 4, 0)]","[(1, 1, -1), (2, 1, 1), (1, 2, 1)]",proper_crossing,false,proper_crossing,false,proper_crossing,false,true
+coplanar_overlap_area,"[(0, 0, 0), (4, 0, 0), (0, 4, 0)]","[(1, 1, 0), (5, 1, 0), (1, 5, 0)]",coplanar_overlap,false,coplanar_overlap,false,coplanar_overlap,false,true
+coplanar_point_touch,"[(0, 0, 0), (4, 0, 0), (0, 4, 0)]","[(4, 0, 0), (6, 0, 0), (4, 2, 0)]",touching_only,false,touching_only,false,touching_only,false,true
+coplanar_segment_touch,"[(0, 0, 0), (4, 0, 0), (0, 4, 0)]","[(4, 0, 0), (0, 4, 0), (4, 4, 0)]",touching_only,false,touching_only,false,touching_only,false,true
+noncoplanar_vertex_interior_touch,"[(0, 0, 0), (4, 0, 0), (0, 4, 0)]","[(1, 1, 0), (2, 2, 2), (0, 2, 2)]",touching_only,false,touching_only,false,touching_only,false,true
+no_intersection_separated,"[(0, 0, 0), (4, 0, 0), (0, 4, 0)]","[(10, 10, 10), (14, 10, 10), (10, 14, 10)]",no_intersection,false,no_intersection,false,no_intersection,false,true
+no_intersection_aabb_overlap,"[(0, 0, 0), (4, 0, 0), (0, 4, 0)]","[(3, 3, -1), (5, 3, 1), (3, 5, 1)]",no_intersection,false,no_intersection,false,no_intersection,false,true
+coplanar_no_intersection_aabb_overlap,"[(0, 0, 0), (4, 0, 0), (0, 4, 0)]","[(3, 3, 0), (5, 3, 0), (3, 5, 0)]",no_intersection,false,no_intersection,false,no_intersection,false,true
+degenerate_point_inside,"[(1, 1, 0), (1, 1, 0), (1, 1, 0)]","[(0, 0, 0), (4, 0, 0), (0, 4, 0)]",touching_only,true,touching_only,true,touching_only,true,true
+degenerate_point_away,"[(10, 10, 0), (10, 10, 0), (10, 10, 0)]","[(0, 0, 0), (4, 0, 0), (0, 4, 0)]",no_intersection,true,no_intersection,true,no_intersection,true,true
+degenerate_segment_pierces,"[(1, 1, -1), (1, 1, 1), (1, 1, 0)]","[(0, 0, 0), (4, 0, 0), (0, 4, 0)]",touching_only,true,touching_only,true,touching_only,true,true
+degenerate_segment_endpoint_touch,"[(4, 0, 0), (6, 0, 0), (5, 0, 0)]","[(0, 0, 0), (4, 0, 0), (0, 4, 0)]",touching_only,true,touching_only,true,touching_only,true,true
+degenerate_segment_away,"[(10, 10, -1), (10, 10, 1), (10, 10, 0)]","[(0, 0, 0), (4, 0, 0), (0, 4, 0)]",no_intersection,true,no_intersection,true,no_intersection,true,true
+degenerate_collinear_overlap,"[(0, 0, 0), (2, 0, 0), (1, 0, 0)]","[(1, 0, 0), (3, 0, 0), (2, 0, 0)]",touching_only,true,touching_only,true,touching_only,true,true
+degenerate_collinear_away,"[(0, 0, 0), (2, 0, 0), (1, 0, 0)]","[(5, 0, 0), (7, 0, 0), (6, 0, 0)]",no_intersection,true,no_intersection,true,no_intersection,true,true
+degenerate_collinear_point_touch,"[(0, 0, 0), (2, 0, 0), (1, 0, 0)]","[(2, 0, 0), (4, 0, 0), (3, 0, 0)]",touching_only,true,touching_only,true,touching_only,true,true
+degenerate_point_on_segment,"[(1, 0, 0), (1, 0, 0), (1, 0, 0)]","[(0, 0, 0), (2, 0, 0), (1, 0, 0)]",touching_only,true,touching_only,true,touching_only,true,true
+degenerate_point_off_segment,"[(1, 1, 0), (1, 1, 0), (1, 1, 0)]","[(0, 0, 0), (2, 0, 0), (1, 0, 0)]",no_intersection,true,no_intersection,true,no_intersection,true,true
