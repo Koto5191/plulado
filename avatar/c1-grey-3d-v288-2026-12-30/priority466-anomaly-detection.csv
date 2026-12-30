@@ -1,0 +1,9 @@
+case,expected_detection,actual_detection,expected_exit,actual_exit,result
+normal,none,none,0,0,pass
+expected_mismatch,expected_mismatch=1,expected_mismatch=1,1,1,pass
+missing_in_csv,missing_in_csv=1,missing_in_csv=1,1,1,pass
+extra_in_csv,extra_in_csv=1,extra_in_csv=1,1,1,pass
+duplicate_in_manifest,duplicate_in_manifest=1,duplicate_in_manifest=1,1,1,pass
+duplicate_in_csv,duplicate_in_csv=1,duplicate_in_csv=1,1,1,pass
+empty_field,incomplete_record=1,incomplete_record=1,1,1,pass
+combined,duplicate_in_csv=1;duplicate_in_manifest=1;extra_in_csv=1;missing_in_csv=1,duplicate_in_csv=1;duplicate_in_manifest=1;extra_in_csv=1;missing_in_csv=1,1,1,pass
