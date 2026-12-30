@@ -1,0 +1,8 @@
+spec_class,main_classifier,checker,note
+dimension -1,no_intersection,no_intersection,agreement
+dimension 0,touching_only,touching_only,position attribute not in label
+"dimension 1 interior/interior, an edge pierces an interior",proper_crossing,proper_crossing,agreement
+"dimension 1 interior/interior, all endpoints on boundaries",touching_only,proper_crossing,"the seven v223 pairs; main criterion is edge piercing, checker criterion is midpoint interior in both"
+dimension 1 interior/boundary,touching_only,touching_only,not distinguished by either label
+dimension 1 boundary/boundary,touching_only,touching_only,not distinguished by either label
+dimension 2,coplanar_overlap,coplanar_overlap,agreement
