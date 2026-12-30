@@ -1,0 +1,19 @@
+check,result,detail
+correspondence_7_unique_ordered,pass,"7 rows, 7 unique ordered face pairs"
+geometry_7_unique_ordered,pass,"7 rows, 7 unique ordered face pairs"
+comparison_7_unique_ordered,pass,"7 rows, 7 unique ordered face pairs"
+mapping_7_unique_ordered,pass,"7 rows, 7 unique ordered face pairs"
+decision_7_unique_ordered,pass,"7 rows, 7 unique ordered face pairs"
+geometry_order_matches,pass,ordered face pairs identical to v240 correspondence
+comparison_order_matches,pass,ordered face pairs identical to v240 correspondence
+mapping_order_matches,pass,ordered face pairs identical to v240 correspondence
+decision_order_matches,pass,ordered face pairs identical to v240 correspondence
+pair1_all_fields,pass,dim1 interior/interior positive endpoints edge/edge edge/edge labels touching_only/proper_crossing
+pair2_all_fields,pass,dim1 interior/interior positive endpoints edge/edge edge/edge labels touching_only/proper_crossing
+pair3_all_fields,pass,dim1 interior/interior positive endpoints edge/edge edge/edge labels touching_only/proper_crossing
+pair4_all_fields,pass,dim1 interior/interior positive endpoints edge/edge vertex/vertex labels touching_only/proper_crossing
+pair5_all_fields,pass,dim1 interior/interior positive endpoints vertex/vertex edge/edge labels touching_only/proper_crossing
+pair6_all_fields,pass,dim1 interior/interior positive endpoints edge/edge edge/edge labels touching_only/proper_crossing
+pair7_all_fields,pass,dim1 interior/interior positive endpoints edge/edge edge/edge labels touching_only/proper_crossing
+label_correctness,unresolved,record correspondence checked; which label is correct is not decided
+automatic_vs_individual,separated,automatic: this CSV correspondence; individual: code-path reading and geometric interpretation remain individual
