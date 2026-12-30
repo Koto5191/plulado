@@ -1,0 +1,7 @@
+case,expected_behaviour,actual_behaviour,expected_exit,actual_exit,result
+actual_wrong_length,undetected_normal,undetected_normal,0,0,pass
+actual_non_hex,undetected_normal,undetected_normal,0,0,pass
+actual_uppercase_hex,undetected_normal,undetected_normal,0,0,pass
+expected_uppercase_hex,detected:expected_mismatch=1,detected:expected_mismatch=1,1,1,pass
+manifest_uppercase_hex,exception:AssertionError,exception:AssertionError,1,1,pass
+result_unexpected_string,undetected_normal,undetected_normal,0,0,pass
