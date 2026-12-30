@@ -1,0 +1,6 @@
+comparison,old_rows,old_unique,old_duplicates,new_only,old_only,common
+cross_hits_vs_proper,1031,1031,0,0,0,1031
+sweep_hits_vs_proper,1031,1031,0,0,0,1031
+sat_hits_vs_proper,1031,1031,0,0,0,1031
+cross_hits_vs_any_intersection,1031,1031,0,0,0,1031
+sweep_candidates_vs_aabb_candidates,9433,9433,0,0,0,9433
