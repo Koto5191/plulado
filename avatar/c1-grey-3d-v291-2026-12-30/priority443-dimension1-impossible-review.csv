@@ -1,0 +1,5 @@
+case_id,endpoint_ordered_pair,geometric_reason,method,status
+D1-X1,interior/interior,"Both sides interior at a common-segment endpoint: each triangle contains a relative neighbourhood of the endpoint within its plane, and the common line direction lies in both planes, so the common part extends past the endpoint, contradicting endpoint maximality.",extension_contradiction,verified_individual
+D1-X2,interior/segment_interior,"Interior on one side and segment_interior on the other: the segment contains points past the endpoint along the common line, and the interior side contains the line direction locally, so the common part extends past the endpoint, contradiction.",extension_contradiction,verified_individual
+D1-X3,segment_interior/interior,"Mirror of interior/segment_interior with A/B exchanged: extension past the endpoint on both sides, contradiction.",extension_contradiction,verified_individual
+D1-X4,segment_interior/segment_interior,"Both degenerate segments contain the endpoint in their relative interior, so each contains points past it along the common line; the common part extends, contradiction.",extension_contradiction,verified_individual
