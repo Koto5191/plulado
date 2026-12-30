@@ -1,0 +1,10 @@
+item,state,basis
+spec_terms_present,source_confirmed,assert term in spec and four terms in spec
+no_unverified_claimed_verified,source_unconfirmed,pass written without assert/input check
+a04_automatic,pass_v253,automatic cross-table
+a04_individual,not_completed,not claimed pass
+a06_individual,pass_limited,seven-pair record correspondence only
+a13_labels,unresolved,seven mismatches remain
+v258_status_record,historical,two source items unconfirmed at v258 time; not overwritten
+v259_source_record,current,"one confirmed, one unconfirmed"
+formal_adoption,pending,not decided
