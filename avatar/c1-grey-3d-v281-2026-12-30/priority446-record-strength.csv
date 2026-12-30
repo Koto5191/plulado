@@ -1,0 +1,15 @@
+check,result,detail
+base25_rows_unique,pass,"25 rows, 25 unique keys, no duplicates"
+recheck21_rows_unique,pass,"21 rows, 21 unique keys, no duplicates"
+impossible4_rows_unique,pass,"4 rows, 4 unique keys, no duplicates"
+dim1_partition,pass,"21+4 partition 25, no missing/extra/overlap"
+dim1_evidence_direct_ordered,pass,evidence string equals endpoint1;endpoint2 attributes in order for all 21
+dim1_impossible_correspondence,pass,4 impossible status/method/reason correspond
+cross7_record_names_unique,pass,7 record names unique
+cross7_source_dimension0_36_rows_recheck_correspond,source_rechecked_v251,record result: pass
+cross7_source_dimension0_33_verified_3_impossible,source_rechecked_v251,record result: pass
+cross7_source_dimension1_25_endpoint_pairs,source_rechecked_v252_v253,"record result: {'realizable': 21, 'impossible_by_geometry': 4}"
+cross7_source_v233_26_cases_dimensions_-1_0_1_2,source_rechecked_v251,record result: pass
+cross7_source_seven_pairs_dimension1_interior_interior,source_rechecked_v251,record result: pass
+cross7_source_spec_terms_present,record_only_unconfirmed_source,record result: pass
+cross7_source_no_unverified_claimed_verified,record_only_unconfirmed_source,record result: pass
