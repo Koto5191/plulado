@@ -1,0 +1,8 @@
+pair_no,face1,face2,main_relation,checker_relation,degenerate_involved,endpoint1_position_face1,endpoint1_position_face2,endpoint2_position_face1,endpoint2_position_face2,midpoint_position_face1,midpoint_position_face2,main_edge_results
+1,37398,37421,touching_only,proper_crossing,false,edge,edge,edge,edge,interior,interior,touch;touch;none;touch;none;touch
+2,37399,37420,touching_only,proper_crossing,false,edge,edge,edge,edge,interior,interior,touch;none;touch;touch;touch;none
+3,37400,37419,touching_only,proper_crossing,false,edge,edge,edge,edge,interior,interior,touch;touch;none;touch;none;touch
+4,37401,37418,touching_only,proper_crossing,false,edge,edge,vertex,vertex,interior,interior,touch;touch;touch;touch;touch;touch
+5,37411,37424,touching_only,proper_crossing,false,vertex,vertex,edge,edge,interior,interior,touch;touch;touch;touch;touch;touch
+6,37412,37423,touching_only,proper_crossing,false,edge,edge,edge,edge,interior,interior,touch;touch;none;touch;none;touch
+7,37413,37422,touching_only,proper_crossing,false,edge,edge,edge,edge,interior,interior,touch;none;touch;touch;touch;none
