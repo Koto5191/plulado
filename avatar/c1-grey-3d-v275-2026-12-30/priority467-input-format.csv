@@ -1,0 +1,10 @@
+case,expected_behaviour,actual_behaviour,expected_exit,actual_exit,result
+expected_empty_only,detected:expected_mismatch=1;incomplete_record=1,detected:expected_mismatch=1;incomplete_record=1,1,1,pass
+actual_empty_only,detected:incomplete_record=1,detected:incomplete_record=1,1,1,pass
+result_empty_only,detected:incomplete_record=1,detected:incomplete_record=1,1,1,pass
+sha_wrong_length_csv,detected:expected_mismatch=1,detected:expected_mismatch=1,1,1,pass
+sha_non_hex_csv,detected:expected_mismatch=1,detected:expected_mismatch=1,1,1,pass
+sha_wrong_length_manifest,exception:AssertionError,exception:AssertionError,1,1,pass
+manifest_malformed_line,exception:AssertionError,exception:AssertionError,1,1,pass
+csv_missing_column,exception:KeyError,exception:KeyError,1,1,pass
+version_non_numeric,exception:ValueError,exception:ValueError,1,1,pass
