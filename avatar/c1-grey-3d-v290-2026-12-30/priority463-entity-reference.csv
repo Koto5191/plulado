@@ -1,0 +1,109 @@
+version,item,documented_value,actual_value,verdict,basis
+v258,obj_name_exists,c1-grey-3d-v258.obj,c1-grey-3d-v258.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v258,readme_submitted_vs_folder,491,491,match,README submitted count vs actual folder file count
+v258,audit_submitted_vs_folder,491,491,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v258,readme_sha_vs_manifest,490,490,match,README SHA target count vs SHA256SUMS line count
+v258,audit_sha_vs_manifest,490,490,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v258,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v258,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v258,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v258,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v259,obj_name_exists,c1-grey-3d-v259.obj,c1-grey-3d-v259.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v259,readme_submitted_vs_folder,495,495,match,README submitted count vs actual folder file count
+v259,audit_submitted_vs_folder,495,495,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v259,readme_sha_vs_manifest,494,494,match,README SHA target count vs SHA256SUMS line count
+v259,audit_sha_vs_manifest,494,494,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v259,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v259,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v259,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v259,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v260,obj_name_exists,c1-grey-3d-v260.obj,c1-grey-3d-v260.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v260,readme_submitted_vs_folder,499,499,match,README submitted count vs actual folder file count
+v260,audit_submitted_vs_folder,499,499,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v260,readme_sha_vs_manifest,498,498,match,README SHA target count vs SHA256SUMS line count
+v260,audit_sha_vs_manifest,498,498,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v260,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v260,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v260,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v260,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v261,obj_name_exists,c1-grey-3d-v261.obj,c1-grey-3d-v261.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v261,readme_submitted_vs_folder,503,503,match,README submitted count vs actual folder file count
+v261,audit_submitted_vs_folder,503,503,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v261,readme_sha_vs_manifest,502,502,match,README SHA target count vs SHA256SUMS line count
+v261,audit_sha_vs_manifest,502,502,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v261,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v261,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v261,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v261,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v262,obj_name_exists,c1-grey-3d-v262.obj,c1-grey-3d-v262.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v262,readme_submitted_vs_folder,507,507,match,README submitted count vs actual folder file count
+v262,audit_submitted_vs_folder,507,507,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v262,readme_sha_vs_manifest,506,506,match,README SHA target count vs SHA256SUMS line count
+v262,audit_sha_vs_manifest,506,506,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v262,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v262,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v262,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v262,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v263,obj_name_exists,c1-grey-3d-v263.obj,c1-grey-3d-v263.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v263,readme_submitted_vs_folder,511,511,match,README submitted count vs actual folder file count
+v263,audit_submitted_vs_folder,511,511,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v263,readme_sha_vs_manifest,510,510,match,README SHA target count vs SHA256SUMS line count
+v263,audit_sha_vs_manifest,510,510,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v263,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v263,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v263,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v263,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v264,obj_name_exists,c1-grey-3d-v264.obj,c1-grey-3d-v264.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v264,readme_submitted_vs_folder,515,515,match,README submitted count vs actual folder file count
+v264,audit_submitted_vs_folder,515,515,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v264,readme_sha_vs_manifest,514,514,match,README SHA target count vs SHA256SUMS line count
+v264,audit_sha_vs_manifest,514,514,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v264,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v264,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v264,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v264,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v265,obj_name_exists,c1-grey-3d-v265.obj,c1-grey-3d-v265.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v265,readme_submitted_vs_folder,519,519,match,README submitted count vs actual folder file count
+v265,audit_submitted_vs_folder,519,519,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v265,readme_sha_vs_manifest,518,518,match,README SHA target count vs SHA256SUMS line count
+v265,audit_sha_vs_manifest,518,518,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v265,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v265,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v265,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v265,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v266,obj_name_exists,c1-grey-3d-v266.obj,c1-grey-3d-v266.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v266,readme_submitted_vs_folder,523,523,match,README submitted count vs actual folder file count
+v266,audit_submitted_vs_folder,523,523,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v266,readme_sha_vs_manifest,522,522,match,README SHA target count vs SHA256SUMS line count
+v266,audit_sha_vs_manifest,522,522,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v266,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v266,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v266,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v266,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v267,obj_name_exists,c1-grey-3d-v267.obj,c1-grey-3d-v267.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v267,readme_submitted_vs_folder,527,527,match,README submitted count vs actual folder file count
+v267,audit_submitted_vs_folder,527,527,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v267,readme_sha_vs_manifest,526,526,match,README SHA target count vs SHA256SUMS line count
+v267,audit_sha_vs_manifest,526,526,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v267,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v267,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v267,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v267,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v268,obj_name_exists,c1-grey-3d-v268.obj,c1-grey-3d-v268.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v268,readme_submitted_vs_folder,531,531,match,README submitted count vs actual folder file count
+v268,audit_submitted_vs_folder,531,531,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v268,readme_sha_vs_manifest,530,530,match,README SHA target count vs SHA256SUMS line count
+v268,audit_sha_vs_manifest,530,530,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v268,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v268,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v268,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v268,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
+v269,obj_name_exists,c1-grey-3d-v269.obj,c1-grey-3d-v269.obj,match,AUDIT_SUMMARY OBJ name vs actual .obj file in folder
+v269,readme_submitted_vs_folder,535,535,match,README submitted count vs actual folder file count
+v269,audit_submitted_vs_folder,535,535,match,AUDIT_SUMMARY submitted count vs actual folder file count
+v269,readme_sha_vs_manifest,534,534,match,README SHA target count vs SHA256SUMS line count
+v269,audit_sha_vs_manifest,534,534,match,AUDIT_SUMMARY SHA target count vs SHA256SUMS line count
+v269,sha_malformed_lines,0,0,match,SHA256SUMS lines not matching '<64 hex>  <name>'
+v269,sha_duplicate_names,0,0,match,duplicate target names in SHA256SUMS: 
+v269,sha_missing_targets,0,0,match,SHA256SUMS targets absent from folder: 
+v269,folder_unlisted_files,0,0,match,folder files neither SHA256SUMS.txt nor listed: 
