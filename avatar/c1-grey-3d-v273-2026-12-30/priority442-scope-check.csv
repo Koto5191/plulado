@@ -1,0 +1,6 @@
+check,result
+register_rows_read_back,16
+status_counts,"{'confirmed': 11, 'partially_confirmed': 2, 'unresolved': 1, 'out_of_scope': 1, 'unconfirmed': 1}"
+disposition_counts,"{'complete_in_scope': 11, 'hold_judgment': 3, 'additional_audit_needed': 2}"
+seven_pairs_label_mismatch_all_7,verified
+status,verified
