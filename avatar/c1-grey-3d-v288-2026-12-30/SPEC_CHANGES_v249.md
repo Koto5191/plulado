@@ -1,0 +1,3 @@
+# Spec changes v249
+
+No specification text change. Fixed `priority442_scope_check.py`: removed the always-true assert, read back the saved `priority442-remaining-audit-register.csv`, and assert IDs A01-A16 without duplicate/missing, status counts 11/2/1/1/1, disposition counts 11/3/2, no empty required fields, values within defined classes, and A07 as automatic_and_individual. `priority442-scope-check.csv` is generated from the read-back verification. README/AUDIT counts aligned to 455 submitted, 454 SHA256SUMS targets, 169 formal steps. No shape/classifier/specification/existing-record change; seven label mismatches remain unresolved; formal adoption pending.
