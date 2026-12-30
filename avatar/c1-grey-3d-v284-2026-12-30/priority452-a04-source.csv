@@ -1,0 +1,5 @@
+item,status,basis
+spec_terms_present,source_confirmed,priority432 asserts four terms in CLASSIFICATION_SPEC.md
+no_unverified_claimed_verified,source_unconfirmed,priority432 writes pass without a corresponding assert or input check
+A04_automatic,pass_v253,dimension1 25 row correspondence
+A04_individual,not_completed,separated
