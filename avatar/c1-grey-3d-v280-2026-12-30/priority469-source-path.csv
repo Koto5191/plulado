@@ -1,0 +1,5 @@
+case,expected_behaviour,actual_behaviour,expected_exit,actual_exit,result
+actual_other_valid_sha,undetected_normal,undetected_normal,0,0,pass
+actual_valid_expected_mismatch,detected:expected_mismatch=1,detected:expected_mismatch=1,1,1,pass
+result_non_match_string,undetected_normal,undetected_normal,0,0,pass
+result_expected_mismatch_but_expected_ok,undetected_normal,undetected_normal,0,0,pass
