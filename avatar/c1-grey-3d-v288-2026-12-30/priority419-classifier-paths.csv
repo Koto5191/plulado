@@ -1,0 +1,8 @@
+case,face1,face2,third_common_dimension,third_length_positive,third_midpoint_position_tri1,third_midpoint_position_tri2,main_relation,main_edge_results,checker_relation,checker_criterion
+pair1,37398,37421,1,true,interior,interior,touching_only,touch;touch;none;touch;none;touch,proper_crossing,overlap midpoint barycentric interior in both triangles
+pair2,37399,37420,1,true,interior,interior,touching_only,touch;none;touch;touch;touch;none,proper_crossing,overlap midpoint barycentric interior in both triangles
+pair3,37400,37419,1,true,interior,interior,touching_only,touch;touch;none;touch;none;touch,proper_crossing,overlap midpoint barycentric interior in both triangles
+pair4,37401,37418,1,true,interior,interior,touching_only,touch;touch;touch;touch;touch;touch,proper_crossing,overlap midpoint barycentric interior in both triangles
+pair5,37411,37424,1,true,interior,interior,touching_only,touch;touch;touch;touch;touch;touch,proper_crossing,overlap midpoint barycentric interior in both triangles
+pair6,37412,37423,1,true,interior,interior,touching_only,touch;touch;none;touch;none;touch,proper_crossing,overlap midpoint barycentric interior in both triangles
+pair7,37413,37422,1,true,interior,interior,touching_only,touch;none;touch;touch;touch;none,proper_crossing,overlap midpoint barycentric interior in both triangles
